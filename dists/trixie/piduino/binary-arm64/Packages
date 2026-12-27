@@ -211,27 +211,6 @@ Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus librar
 
 Package: libmodbuspp-dev
 Architecture: arm64
-Version: 1.1.8
-Priority: optional
-Section: libdevel
-Maintainer: Pascal JEAN <pascal.jean@piduino.org>
-Installed-Size: 283
-Depends: libmodbuspp (= 1.1.8),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.4)
-Filename: pool/bookworm/piduino/arm64/libmodbuspp-dev_1.1.8_arm64.deb
-Size: 63348
-MD5sum: dddf0d1e6e04185762e802a825ec58b3
-SHA1: f0c2da754f2f754c5a72ac8bb94936152a49dabc
-SHA256: 64c21284f3993a8097f27e7d278c6053643a08c5de14ac0f81bfbba8cf93f2c1
-SHA512: f9cdeb2137ff5a6246652cf032c5daed0defabaa5542179a35f204da0b943d6ae0cf7a66329a600a6e4b6b9685e82c6051134091dbb568f17f1e138774cbee4e
-Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
-  A C++ wrapper for the libmodbus library, to send/receive data with a device which
-  respects the Modbus protocol. This library can use a serial port or an
-  Ethernet connection.
-  This package provides the development files.
-
-Package: libmodbuspp-dev
-Architecture: arm64
 Version: 1.1.9
 Priority: optional
 Section: libdevel
@@ -251,6 +230,28 @@ Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus librar
   Ethernet connection.
   This package provides the development files.
 
+Package: libmodbuspp-dev
+Architecture: arm64
+Version: 1.2.1
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 298
+Depends: libmodbuspp (= 1.2.1),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.6)
+Filename: pool/bookworm/piduino/arm64/libmodbuspp-dev_1.2.1_arm64.deb
+Size: 66012
+MD5sum: eab74b91a36003b70cc245b40997df89
+SHA1: fd8efd307233e8469dbe699f1d10ab6c7dfc83e5
+SHA256: c348cb0e33389eabff93f5908a2e0cd766e69c59e9ecccf29289cca7ea66ff80
+SHA512: 93b3cad2e6a197825bfc858172c01f4f0d8ec1c2034c5331d3daa8732acdcec4be22b951fc054b0a4c4c7489f01343fc145175aa3ce247cfda9d9e82aa51968b
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+   A C++ wrapper for the libmodbus library, to send/receive data with a device which
+   respects the Modbus protocol. This library can use a serial port or an
+   Ethernet connection.
+ This package provides the development files.
+
 Package: libmodbuspp-doc
 Architecture: arm64
 Version: 1.1.40
@@ -264,26 +265,6 @@ MD5sum: 26b451515eabd2b10b002eaf023474cd
 SHA1: ef96df41258c1acd014ec109ed57267a956ce335
 SHA256: 76e7c562dfe1d77f72479223df925efdf7c812e99e8d60a18a1f7ebc0db4464b
 SHA512: e0bba7be4dc0779a6d25a6c388ae82f67e2338bf7f0f8739ed12c45e56b931df42bd306343530ea306db4265d3bb00f40ce6673d75eef03d9e55fe7253081cca
-Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
-  A C++ wrapper for the libmodbus library, to send/receive data with a device which
-  respects the Modbus protocol. This library can use a serial port or an
-  Ethernet connection.
-  This package provides the API documentation.
-
-Package: libmodbuspp-doc
-Architecture: arm64
-Version: 1.1.8
-Priority: optional
-Section: libdevel
-Maintainer: Pascal JEAN <pascal.jean@piduino.org>
-Installed-Size: 3078
-Filename: pool/bookworm/piduino/arm64/libmodbuspp-doc_1.1.8_arm64.deb
-Size: 892024
-MD5sum: 3cbb06ac28a1af2d7a8dda00954ff837
-SHA1: 4afff56bf638d96ff79cb8f550d16432c3287ad1
-SHA256: 808a1c0287f0535d606059d920974c5862b3d6635bfb838589e9c453c2093963
-SHA512: 458101b83f82bc1a9ae626c3d77c6747971c234e6b758a35ea93856f1cee4825c0af13329dd347d94e26fc4583f7cc50dfdda50e2fa07c749c6b4463c70a34eb
 Homepage: https://github.com/epsilonrt/libmodbuspp
 Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
   A C++ wrapper for the libmodbus library, to send/receive data with a device which
@@ -311,6 +292,27 @@ Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus librar
   Ethernet connection.
   This package provides the API documentation.
 
+Package: libmodbuspp-doc
+Architecture: arm64
+Version: 1.2.1
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 3595
+Filename: pool/bookworm/piduino/arm64/libmodbuspp-doc_1.2.1_arm64.deb
+Size: 967444
+MD5sum: 85891031d256678fe083d03b537afc52
+SHA1: 88cb2091c8fa2c6666864f7cb8e8d08a3adb5102
+SHA256: a0e4611be1a23c1a3fe03c7120916e27bfccd9f9bba771446110413642930ea7
+SHA512: 0c2321fe7d4bcb6664449ebc8f746d85ff4ba7782edacaea1a00c9888967d66491618e6022f90e9b3d2ff292ecbe36f2c8eabdcd0a17520f7806b19b14bac689
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+   A C++ wrapper for the libmodbus library, to send/receive data with a device which
+   respects the Modbus protocol. This library can use a serial port or an
+   Ethernet connection.
+ This package provides the API documentation.
+
 Package: libmodbuspp
 Architecture: arm64
 Version: 1.1.40
@@ -325,27 +327,6 @@ MD5sum: 2e0732b9b9971152fd459ddac1ebb793
 SHA1: cbb6609cb41cfdf482793a406556137d7a43a787
 SHA256: c5fdeb554803b8bc03f522faad9025d9f8ac56199650162d6d37cc3f6374bf53
 SHA512: ef4a6d5f545e72bc7dc5aba57218b4d5ba300be4a53078cecd317db2f172b28cb6994abd06ecfc991d1734dcf478f7012184ace086c26207f8e11dc94558c028
-Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
-  A C++ wrapper for the libmodbus library, to send/receive data with a device which
-  respects the Modbus protocol. This library can use a serial port or an
-  Ethernet connection.
-  This package provides the shared libriairie itself.
-
-Package: libmodbuspp
-Architecture: arm64
-Version: 1.1.8
-Priority: optional
-Section: libs
-Maintainer: Pascal JEAN <pascal.jean@piduino.org>
-Installed-Size: 1416
-Depends: libstdc++6,libmodbusepsi5 (>= 3.1.4)
-Filename: pool/bookworm/piduino/arm64/libmodbuspp_1.1.8_arm64.deb
-Size: 157620
-MD5sum: f083a0fe67f374f0c47944bd55b9cfc9
-SHA1: 782212e5dcb1668740c93843c765c4bd072271b0
-SHA256: 7cb143591aa2e764df0a650352925810f954e7091784caac986bdc620fe15c00
-SHA512: d285a09c6cacc49da60ba375074c0754e0322f359c8869669fb7c6630c3ba75840a28857f69145a6d8b3f692816fb7e1bc9a8a85aec4e2ead4e629d994aa06cc
 Homepage: https://github.com/epsilonrt/libmodbuspp
 Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
   A C++ wrapper for the libmodbus library, to send/receive data with a device which
@@ -373,6 +354,28 @@ Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus librar
   respects the Modbus protocol. This library can use a serial port or an
   Ethernet connection.
   This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: arm64
+Version: 1.2.1
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 1804
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.6)
+Filename: pool/bookworm/piduino/arm64/libmodbuspp_1.2.1_arm64.deb
+Size: 179678
+MD5sum: a0d2f6b6bc99c82c1b25f75d25793a77
+SHA1: bcdcb252dcd7901affebed248b6b2987b1a9f828
+SHA256: e9acdee14a8edd07f532ed80441f94e27c3138457be976645d36f3cdedef6687
+SHA512: 2f060379ad6a65607d108dc0d267b0ab68cecdfa7461ca66a1d53ee582ea451abe5211c62af5b1e49a87a36cb340734945dd8ca2bf340193f624a6c3f5a2d09a
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+   A C++ wrapper for the libmodbus library, to send/receive data with a device which
+   respects the Modbus protocol. This library can use a serial port or an
+   Ethernet connection.
+ This package provides the shared libriairie itself.
 
 Package: libpiduino-dev
 Architecture: arm64
