@@ -1,2 +1,4 @@
 # Packages whose latest armhf version must run on ARMv6 (Raspberry Pi 1 and Zero),
 # one name per line. Add a package here once it is built on Raspbian.
+libmodbus5
+libmodbus-dev

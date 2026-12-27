@@ -1,3 +1,51 @@
+Package: libmodbus-dev
+Architecture: armhf
+Version: 3.1.11-2~epsi12+1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbus
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Installed-Size: 122
+Depends: libmodbus5 (= 3.1.11-2~epsi12+1)
+Filename: pool/bookworm/piduino/armhf/libmodbus-dev_3.1.11-2~epsi12+1_armhf.deb
+Size: 20908
+MD5sum: f2eed512d36541fff71c59e022f6370a
+SHA1: d6e9148262a51989c48449887b32b4c761b3389a
+SHA256: 08b5c3ad744e0e34db115a45a2e8818ed3af89f57ae409dcbc15c8ea0c2f8f09
+SHA512: 4e508d0b1b66940a8ddaa1dda1195ee532270b45b9d14903cf1bb8159c224fb85d43a703c4c2a7ba6e7786115ffb0c2cc3c54cf87cdcb777c0ad47b32566dc8a
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbus5
+Architecture: armhf
+Version: 3.1.11-2~epsi12+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbus
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Installed-Size: 73
+Depends: libc6 (>= 2.15)
+Filename: pool/bookworm/piduino/armhf/libmodbus5_3.1.11-2~epsi12+1_armhf.deb
+Size: 30920
+MD5sum: 6a37ab5c6a7dbf9e569888c9902184d1
+SHA1: 3412ceb7aec3320fa8fed4c59113fcd0e5d4a9fc
+SHA256: a0a8ab3d5a5cab1d48dda1a1e69867fcdd09f48c2a0291925b06c5d3d1d23667
+SHA512: bea4b167b5ca631af73074181e5146a5d7736d25b67676819ae0e967267a3e9eb193e3fe02df3e37e038e5babc38eca6569254512333064be8888ce3090e4189
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
 Package: libmodbusepsi-dev
 Architecture: armhf
 Version: 3.1.4-5
