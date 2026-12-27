@@ -16,8 +16,8 @@ pre{background:#f3f4f6;padding:1rem;overflow-x:auto;border-radius:6px}
 <a href="https://github.com/epsilonrt/mbpoll">mbpoll</a> and related projects.</p>
 <h2>Installation</h2>
 <pre>sudo apt install wget gpg lsb-release
-wget -qO- https://apt.piduino.org/piduino-key.asc | gpg --dearmor | sudo tee /usr/share/keyrings/piduino-archive-keyring.gpg &gt;/dev/null
-echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.piduino.org $(lsb_release -cs) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
+wget -qO- https://apt.epsilonrt.fr/piduino-key.asc | gpg --dearmor | sudo tee /usr/share/keyrings/piduino-archive-keyring.gpg &gt;/dev/null
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.epsilonrt.fr $(lsb_release -cs) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
 sudo apt update</pre>
 <p>Check the key fingerprint:</p>
 <pre>gpg --show-keys /usr/share/keyrings/piduino-archive-keyring.gpg

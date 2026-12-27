@@ -18,7 +18,7 @@ Section: misc
 Priority: optional
 Homepage: https://github.com/epsilonrt/apt-repo
 Description: signing keys of the Piduino APT repository
- Keeps the keys that sign http://apt.piduino.org up to date through apt upgrade.
+ Keeps the keys that sign http://apt.epsilonrt.fr up to date through apt upgrade.
 END
 deb="${NAME}_${VERSION}_all.deb"
 dpkg-deb --root-owner-group --build "$TMP/pkg" "$TMP/$deb" >/dev/null

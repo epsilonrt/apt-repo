@@ -1,6 +1,6 @@
-# apt.piduino.org
+# apt.epsilonrt.fr
 
-Signed Debian packages for Piduino, published with GitHub Pages at <http://apt.piduino.org>.
+Signed Debian packages for Piduino, published with GitHub Pages at <http://apt.epsilonrt.fr>.
 Installation instructions are in [index.html](index.html).
 
 | Path | Content |
