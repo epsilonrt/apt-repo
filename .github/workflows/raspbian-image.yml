@@ -1,0 +1,69 @@
+name: Raspbian build image
+
+# Run by hand: the projects that use the image choose its version by digest
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the image on ghcr.io (otherwise only build and check it)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: ghcr.io/epsilonrt/raspbian-build
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install the tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends mmdebstrap uidmap qemu-user-static binfmt-support
+          # mmdebstrap runs without root access, in a user namespace
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          grep -q "^$USER:" /etc/subuid ||
+            sudo usermod --add-subuids 100000-165535 --add-subgids 100000-165535 "$USER"
+
+      - name: Build the root file system
+        run: raspbian/build-rootfs "$RUNNER_TEMP/rootfs.tar"
+
+      # QEMU_CPU makes QEMU refuse what an ARM1176 (Raspberry Pi 1 and Zero) cannot run
+      - name: Make the image
+        run: |
+          docker import --platform linux/arm/v6 \
+            --change 'ENV QEMU_CPU=arm1176' \
+            --change 'CMD ["/bin/bash"]' \
+            --change 'LABEL org.opencontainers.image.source=https://github.com/epsilonrt/apt-repo' \
+            --change 'LABEL org.opencontainers.image.description=Raspbian bookworm build image, for packages that run on every Raspberry Pi' \
+            "$RUNNER_TEMP/rootfs.tar" "$IMAGE:bookworm"
+
+      - name: Check its compiler
+        run: |
+          docker run --rm --network=none --platform linux/arm/v6 -v "$PWD/raspbian:/raspbian:ro" \
+            "$IMAGE:bookworm" /raspbian/check-toolchain
+
+      - name: Publish the image
+        if: inputs.publish && github.ref == 'refs/heads/main'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          dated="$IMAGE:bookworm-$(date -u +%Y%m%d)-$GITHUB_RUN_ID"
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag "$IMAGE:bookworm" "$dated"
+          docker push "$dated"
+          docker push "$IMAGE:bookworm"
+          docker logout ghcr.io
+          echo "Published as \`$(docker inspect --format '{{index .RepoDigests 0}}' "$IMAGE:bookworm")\`" \
+            >> "$GITHUB_STEP_SUMMARY"

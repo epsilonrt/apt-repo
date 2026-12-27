@@ -41,7 +41,9 @@ rebuilt on Raspbian also run on ARMv6 (Raspberry Pi 1, Zero): list them in `conf
 so that `tools/check-repo` refuses an ARMv7 build.
 
 `raspbian/` holds the recipe of the image that builds them: `build-rootfs` makes it,
-`check-toolchain` and `build-deb` run in it. `libmodbus5` and `libmodbus-dev` are built this way.
+`check-toolchain` and `build-deb` run in it. The workflow `Raspbian build image`, run by
+hand, publishes it as `ghcr.io/epsilonrt/raspbian-build`; projects refer to it by digest.
+`libmodbus5` and `libmodbus-dev` are built this way.
 
 ## Publish a release
 
