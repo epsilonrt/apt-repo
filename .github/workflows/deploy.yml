@@ -44,3 +44,29 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # apt.piduino.org is served by epsilonrt/apt-mirror: tell it which commit to publish
+  mirror:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions: {}
+    concurrency:
+      group: apt-mirror
+      cancel-in-progress: false
+    environment: apt-mirror
+    steps:
+      - name: Update source-revision in apt-mirror
+        env:
+          DEPLOY_KEY: ${{ secrets.MIRROR_DEPLOY_KEY }}
+          HOST_KEY: github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+        run: |
+          install -d -m 700 ~/.ssh
+          (umask 077; echo "$DEPLOY_KEY" > ~/.ssh/mirror; echo "$HOST_KEY" > ~/.ssh/known_hosts)
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/mirror -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
+          git clone -q --depth 1 git@github.com:epsilonrt/apt-mirror.git mirror
+          cd mirror
+          echo "$GITHUB_SHA" > source-revision
+          if git diff --quiet; then echo "apt-mirror is already up to date"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qam "Publish apt-repo $GITHUB_SHA"
+          git push -q origin HEAD:main

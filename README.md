@@ -17,6 +17,13 @@ Installation instructions are in [index.html](index.html).
 | `tools/build-keyring` | Builds the `piduino-archive-keyring` package |
 | `tools/setup-signing-subkey` | Creates the signing subkey, run once by the maintainer |
 
+## Two names, one repository
+
+This repository is served as `apt.epsilonrt.fr`. The former name, `apt.piduino.org`, has the
+same content: it is served by [apt-mirror](https://github.com/epsilonrt/apt-mirror), because
+GitHub Pages accepts one domain per site. Each deployment updates it automatically, there is
+nothing to do there.
+
 ## Supported suites
 
 Two Debian releases are published: old (`bookworm`) and current (`trixie`).
