@@ -46,7 +46,7 @@ jobs:
             --change 'ENV QEMU_CPU=arm1176' \
             --change 'CMD ["/bin/bash"]' \
             --change 'LABEL org.opencontainers.image.source=https://github.com/epsilonrt/apt-repo' \
-            --change 'LABEL org.opencontainers.image.description=Raspbian bookworm build image, for packages that run on every Raspberry Pi' \
+            --change 'LABEL org.opencontainers.image.description="Raspbian bookworm build image, for packages that run on every Raspberry Pi"' \
             "$RUNNER_TEMP/rootfs.tar" "$IMAGE:bookworm"
 
       - name: Check its compiler
