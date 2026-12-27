@@ -1,0 +1,4 @@
+# Projects whose GitHub releases can be imported, one per line. A release must hold
+# exactly these packages for each architecture.
+# name     repository          pool      architectures  packages
+piduino    epsilonrt/piduino   bookworm  arm64,armhf    libpiduino,libpiduino-dev,libpiduino-doc,piduino-utils

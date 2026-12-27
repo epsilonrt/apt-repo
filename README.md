@@ -9,6 +9,9 @@ Installation instructions are in [index.html](index.html).
 | `dists/` | Signed indexes, generated: do not edit |
 | `conf/suites` | Suites, the pool each one uses, and architectures |
 | `conf/armv6` | Packages whose latest armhf version must run on ARMv6 |
+| `conf/sources` | Projects whose releases can be imported, with the expected packages |
+| `tools/release` | Publishes the latest release of a project |
+| `tools/import-release` | Imports the packages of a release into the pool, used by `tools/release` |
 | `tools/update-index` | Rebuilds and signs the suites that changed (`--dry-run` to preview) |
 | `tools/check-repo` | Checks signatures, checksums, secrets and size |
 | `tools/publish` | Runs both, then commits and pushes after confirmation |
@@ -37,7 +40,17 @@ The armhf packages currently need ARMv7 (Raspberry Pi 2, Zero 2 W or later). Pac
 rebuilt on Raspbian also run on ARMv6 (Raspberry Pi 1, Zero): list them in `conf/armv6`
 so that `tools/check-repo` refuses an ARMv7 build.
 
-## Publish a package
+## Publish a release
+
+Once the release of a project listed in `conf/sources` is on GitHub, with its packages:
+
+    tools/release piduino
+
+It downloads the latest release (or the given tag), checks it, keeps the 3 latest versions,
+tests the installation, signs, shows the changes and pushes after confirmation. On any error,
+the repository is left as it was. `apt.piduino.org` follows automatically.
+
+For a package that does not come from a release:
 
     cp mypackage_1.0_arm64.deb pool/bookworm/piduino/arm64/
     tools/test-install

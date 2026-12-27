@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Import the Debian packages of a GitHub release into the pool.
+
+Nothing is copied unless every package passes every check."""
+import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile, urllib.request
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+API = os.environ.get('GITHUB_API_URL', 'https://api.github.com')
+MAX_SIZE = 100_000_000   # GitHub file limit
+ap = argparse.ArgumentParser(description=__doc__)
+ap.add_argument('project', help='name in conf/sources')
+ap.add_argument('tag', nargs='?', help='release tag (default: the latest release)')
+args = ap.parse_args()
+
+
+def fail(message):
+    sys.exit(f'error: {message}')
+
+
+def get(url):
+    request = urllib.request.Request(url, headers={'User-Agent': 'apt-repo-import'})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as r:
+            data = r.read(MAX_SIZE + 1)
+    except OSError as e:
+        fail(f'cannot download {url}: {e}')
+    if len(data) > MAX_SIZE:
+        fail(f'file over 100 MB: {url}')
+    return data
+
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+lines = [l.split() for l in open(f'{ROOT}/conf/sources') if l.strip() and l[0] != '#']
+sources = {l[0]: l[1:] for l in lines}
+if args.project not in sources:
+    fail(f'{args.project} is not in conf/sources')
+repository, pool, archs, packages = sources[args.project]
+which = f'tags/{args.tag}' if args.tag else 'latest'
+release = json.loads(get(f'{API}/repos/{repository}/releases/{which}'))
+tag = release['tag_name']
+if release['draft'] or release['prerelease']:
+    fail(f'{tag} is a draft or a pre-release')
+if not tag.startswith('v') or not tag[1:2].isdigit():
+    fail(f'unexpected tag: {tag}')
+version = tag[1:]
+
+expected = {f'{p}_{version}_{a}.deb': (p, a) for a in archs.split(',') for p in packages.split(',')}
+assets = {a['name']: a for a in release['assets'] if a['name'].endswith('.deb')}
+if missing := sorted(set(expected) - set(assets)):
+    fail(f'{tag}: missing packages: {", ".join(missing)}')
+if extra := sorted(set(assets) - set(expected)):
+    fail(f'{tag}: unexpected packages: {", ".join(extra)}')
+
+with tempfile.TemporaryDirectory() as tmp:
+    new = []
+    for name, (package, arch) in sorted(expected.items()):
+        data = get(assets[name]['browser_download_url'])
+        if assets[name].get('digest') != f'sha256:{sha256(data)}':
+            fail(f'{name}: SHA256 differs from the one given by GitHub')
+        path = f'{tmp}/{name}'
+        with open(path, 'wb') as f:
+            f.write(data)
+        r = subprocess.run(['dpkg-deb', '-f', path, 'Package', 'Version', 'Architecture'], capture_output=True, text=True)
+        fields = dict(l.split(': ', 1) for l in r.stdout.splitlines() if ': ' in l)
+        if r.returncode or fields != {'Package': package, 'Version': version, 'Architecture': arch}:
+            fail(f'{name}: the package does not match its name: {fields or r.stderr.strip()}')
+        if subprocess.run(['dpkg-deb', '--contents', path], stdout=subprocess.DEVNULL).returncode:
+            fail(f'{name}: damaged package')
+        target = f'{ROOT}/pool/{pool}/piduino/{arch}/{name}'
+        if not os.path.exists(target):
+            new.append((path, target))
+        elif sha256(open(target, 'rb').read()) != sha256(data):
+            fail(f'{name} is already published with a different content: release a new version')
+    for path, target in new:
+        shutil.copyfile(path, target)
+        os.chmod(target, 0o644)
+        print(f'imported {os.path.basename(target)}')
+print(f'{args.project} {version}: {len(new)} new package(s), {len(expected) - len(new)} already published')

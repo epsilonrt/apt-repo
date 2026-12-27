@@ -1,0 +1,30 @@
+#!/bin/bash
+# Publish a GitHub release of a project: import, prune, test, sign and push.
+# On any error or refusal, the repository is left as it was.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+[ $# -ge 1 ] && [ $# -le 2 ] || { echo "usage: $0 project [tag]" >&2; exit 2; }
+[ -z "$(git status --porcelain)" ] || { echo "error: there are uncommitted changes, see 'git status'" >&2; exit 1; }
+[ "$(git branch --show-current)" = main ] || { echo "error: not on the main branch" >&2; exit 1; }
+git fetch -q origin main
+[ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] ||
+  { echo "error: main and origin/main differ: run 'git pull --ff-only' or tools/publish first" >&2; exit 1; }
+
+start=$(git rev-parse HEAD)
+restore() {
+  status=$?
+  # The tree was clean at the start: only what this run changed is undone
+  if [ $status != 0 ] && [ "$(git rev-parse HEAD)" = "$start" ]; then
+    git reset -q; git checkout -q -- pool dists; git clean -fdq -- pool dists
+    echo "Nothing was published, the repository is unchanged." >&2
+  fi
+}
+trap restore EXIT
+trap 'exit 130' INT TERM
+
+tools/import-release "$@"
+tools/prune
+if [ -z "$(git status --porcelain)" ]; then echo "Already published, nothing to do."; exit 0; fi
+echo "Testing the installation on every suite..."
+tools/test-install
+tools/publish "Publish the latest $1 release"

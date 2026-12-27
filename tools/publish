@@ -11,4 +11,8 @@ if git diff --cached --quiet; then echo "Nothing to commit."; else
   [ "$answer" = y ] || { git reset -q; echo "Cancelled, nothing was pushed."; exit 1; }
   git commit -qm "${1:-Update packages}"
 fi
-git push
+# Use the GitHub CLI of this system, whatever the credential helpers of the user
+if ! git -c credential.helper= -c credential.helper='!gh auth git-credential' push -q origin main; then
+  echo "error: committed but not pushed: run tools/publish again" >&2; exit 1
+fi
+echo "Pushed. Follow the deployment at https://github.com/epsilonrt/apt-repo/actions"
