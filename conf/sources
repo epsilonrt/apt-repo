@@ -3,3 +3,4 @@
 # name       repository              pool      architectures      packages
 piduino      epsilonrt/piduino       bookworm  arm64,armhf        libpiduino,libpiduino-dev,libpiduino-doc,piduino-utils
 libmodbuspp  epsilonrt/libmodbuspp   bookworm  amd64,arm64,armhf  libmodbuspp,libmodbuspp-dev,libmodbuspp-doc
+mbpoll       epsilonrt/mbpoll        bookworm  amd64,arm64,armhf  mbpoll
