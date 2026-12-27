@@ -40,6 +40,9 @@ The armhf packages currently need ARMv7 (Raspberry Pi 2, Zero 2 W or later). Pac
 rebuilt on Raspbian also run on ARMv6 (Raspberry Pi 1, Zero): list them in `conf/armv6`
 so that `tools/check-repo` refuses an ARMv7 build.
 
+`raspbian/` holds the recipe of the image that builds them: `build-rootfs` makes it,
+`check-toolchain` and `build-deb` run in it. `libmodbus5` and `libmodbus-dev` are built this way.
+
 ## Publish a release
 
 Once the release of a project listed in `conf/sources` is on GitHub, with its packages:

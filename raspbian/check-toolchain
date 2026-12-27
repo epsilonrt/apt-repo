@@ -1,0 +1,26 @@
+#!/bin/sh
+# Run in the build image: its compiler must make ARMv6 binaries, C++ runtime included.
+set -e
+tmp=$(mktemp -d)
+cat > "$tmp/t.cpp" <<'END'
+#include <atomic>
+#include <iostream>
+#include <map>
+#include <stdexcept>
+#include <string>
+#include <thread>
+int main() {
+  std::atomic<int> n{0};
+  std::thread a([&] { for (int i = 0; i < 1000; i++) n++; });
+  a.join();
+  std::map<std::string, double> m{{"x", 1.5}};
+  try { throw std::runtime_error("ok"); }
+  catch (const std::exception &e) { std::cout << e.what() << ' ' << n / m["x"] << std::endl; }
+}
+END
+for option in "" -static; do
+  g++ -O2 -Wno-psabi -pthread $option -o "$tmp/t" "$tmp/t.cpp"
+  readelf -A "$tmp/t" | grep 'Tag_CPU_arch: v6$' || { echo "error: not an ARMv6 binary ($option)" >&2; exit 1; }
+  [ "$("$tmp/t")" = "ok 666.667" ] || { echo "error: the program failed ($option)" >&2; exit 1; }
+done
+echo "ARMv6 toolchain OK"

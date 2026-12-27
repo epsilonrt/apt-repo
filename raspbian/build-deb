@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run in the build image: build and test a Debian source package.
+# build-deb package.dsc output-directory
+set -e
+dsc=$(realpath "$1") out=$(realpath "$2")
+work=$(mktemp -d)
+cd "$work"
+dpkg-source -x "$dsc" src
+cd src
+apt-get update
+DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --no-install-recommends ./
+dpkg-buildpackage -b -us -uc
+cp ../*.deb "$out"

@@ -1,0 +1,29 @@
+#!/bin/bash
+# Build the root file system of the Raspbian bookworm build image: build-rootfs out.tar
+# Its compiler makes binaries that run on every Raspberry Pi, ARMv6 included, which a
+# compiler option cannot do on Debian: the parts of libgcc and libstdc++ linked into
+# the binaries would still need ARMv7.
+# Needs mmdebstrap, uidmap, and QEMU registered for armhf on other processors.
+set -euo pipefail
+cd "$(dirname "$0")"
+out=${1:?usage: $0 out.tar}
+FINGERPRINT=A0DA38D0D76E8B5D638872819165938D90FDDD2E
+MIRROR=${RASPBIAN_MIRROR:-http://archive.raspbian.org/raspbian}
+tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
+chmod 755 "$tmp"
+
+# The key file must hold this key and no other one
+found=$(gpg --batch --show-keys --with-colons raspbian-key.asc | awk -F: '/^pub/{p=1} /^fpr/&&p{print $10;p=0}')
+[ "$found" = "$FINGERPRINT" ] || { echo "error: unexpected Raspbian key: $found" >&2; exit 1; }
+gpg --batch --dearmor < raspbian-key.asc > "$tmp/raspbian.gpg"
+
+# The packages are run on an ARM1176, the processor of the Raspberry Pi 1 and Zero
+export QEMU_CPU=arm1176
+# check/qemu runs a Debian program, which needs ARMv7
+mmdebstrap --skip=check/qemu --mode=unshare --variant=buildd --architectures=armhf \
+  --include=apt,ca-certificates,git --aptopt='APT::Install-Recommends "false"' \
+  --customize-hook='rm -f "$1/etc/apt/sources.list.d/"*' \
+  --customize-hook='mkdir -p "$1/usr/share/keyrings"' \
+  --customize-hook="copy-in $tmp/raspbian.gpg /usr/share/keyrings" \
+  --customize-hook="echo 'deb [signed-by=/usr/share/keyrings/raspbian.gpg] $MIRROR bookworm main' > \"\$1/etc/apt/sources.list\"" \
+  bookworm "$out" "deb [signed-by=$tmp/raspbian.gpg] $MIRROR bookworm main"
