@@ -55,7 +55,10 @@ def compare_versions(a, b):
     return 1 if subprocess.run(['dpkg', '--compare-versions', a, 'gt', b]).returncode == 0 else -1
 
 
-files = [os.path.join(d, f) for d, sub, fs in os.walk(ROOT) if '.git' not in d.split(os.sep) for f in fs]
+# Clones of the projects are never published
+SKIPPED = {'.git', 'external-repos'}
+files = [os.path.join(d, f) for d, sub, fs in os.walk(ROOT)
+         if os.path.relpath(d, ROOT).split(os.sep)[0] not in SKIPPED for f in fs]
 debs = [f for f in files if f.endswith('.deb')]
 with ThreadPoolExecutor() as pool:
     sums = dict(zip(debs, pool.map(digest, debs)))

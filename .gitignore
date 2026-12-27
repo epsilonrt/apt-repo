@@ -11,3 +11,6 @@
 # Local working notes
 CLAUDE.local.md
 .claude/
+
+# Clones of the packaged projects
+/external-repos/
