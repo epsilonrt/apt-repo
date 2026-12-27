@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Components: piduino
+Date: Sun, 27 Dec 2026 12:55:32 +0000
+Label: apt.piduino.org
+Origin: Piduino repository
+Suite: trixie
+MD5Sum:
+ f43111a7305659cfb80c34baa41d87d0            21130 piduino/binary-amd64/Packages
+ a9b804f91ef6e7300805865c034dcaef             5856 piduino/binary-amd64/Packages.bz2
+ e378130d4e46c7f0ad25761d1e2dbe6f             6018 piduino/binary-amd64/Packages.gz
+ c8d9660b425284bb6cdd000a7f58e1b3            41988 piduino/binary-arm64/Packages
+ c05d18423f0fb7f4f8b47124dbd133a1            10202 piduino/binary-arm64/Packages.bz2
+ 7dea9f13d6e14d42e4355c6068585b1f            10850 piduino/binary-arm64/Packages.gz
+SHA1:
+ 00816aaaeca6ecb374bc66ad99934a49f0278093            21130 piduino/binary-amd64/Packages
+ fe99231c48071b154f52eff4fce88363137c76eb             5856 piduino/binary-amd64/Packages.bz2
+ d4ea46a50e658117a6591d239c95b7bd70547407             6018 piduino/binary-amd64/Packages.gz
+ b43f4ec3ec64e3eabe769d40a4bc313593a05e54            41988 piduino/binary-arm64/Packages
+ 229221903135a7d8c0e2e50cdad16c92f29d1cba            10202 piduino/binary-arm64/Packages.bz2
+ c64c63275b92d38bc666f11b522a702617582cc6            10850 piduino/binary-arm64/Packages.gz
+SHA256:
+ 7d608f9cacf488b09b80e958a7ea10af32cf0f106bed3a69c239eee4fc02fac8            21130 piduino/binary-amd64/Packages
+ 224434ea2865e51c99a5ff8e8e5f609277a48af32006a23726a3b5a9afa1165c             5856 piduino/binary-amd64/Packages.bz2
+ a03a07a5f39a9b0e542d7907c672342357f530eca2e5e476a5faa95e2b719b62             6018 piduino/binary-amd64/Packages.gz
+ 3b0f720db7651f1065a6bbc8a0231d0e47134ba2a14a55c956c63625e4ada4eb            41988 piduino/binary-arm64/Packages
+ 6bfc2b9cc32dc29039de51173c67c01e4e6779591b54b0cfaa75ddbc4688c1d3            10202 piduino/binary-arm64/Packages.bz2
+ 8a250bc78a60d8e07c4bbedabf6f417b25127b2bb848149829312dc8e34724ff            10850 piduino/binary-arm64/Packages.gz
+SHA512:
+ 567e1c1d9d7a2dbc7ff41952af39c982865da8e0479f0f0c7d88f64b68c3b68f7b160a5a2257a5993c6cb27d5f40b622c710a9c50de98b0990a8d55b2a11cd19            21130 piduino/binary-amd64/Packages
+ bec3c56abd86b37ead31e4f1ecb745538244d86f55d2f00d52caccb4d10a8f3d03a411ab4771e8ff14f13e6037fb2f059322907bd000eac96d780e8b2c8dd5ad             5856 piduino/binary-amd64/Packages.bz2
+ 701e38a941ef044f9669d2da8237ceb25d410cb748ea18f417424916b94b2bd6e3fad7476fc94a8397399102cecf9cbf9601a21e5ff8b8657fed2abcdc34ab21             6018 piduino/binary-amd64/Packages.gz
+ 24b3bd65fc8490f784c38c6d38f6833fb347c604b8c14a6110521cf006daa40f2f157d3a2218a35477f0dabc51187be99f15953d500da11b40f076de9b5f7c56            41988 piduino/binary-arm64/Packages
+ 437a71447579bdc1940635c95704db78ae68ab22602f3d0b6dbcc109fecf2b25136f0bf79525624d1c177f405b1297e296d24692559c6a162c2f8ea67e9eb630            10202 piduino/binary-arm64/Packages.bz2
+ 9246cbc289d243960f3ab7c017630cf7c19116f8d8ffcd46da085cb386e89e27ae6099fe25b871de398702ee7802084509f17462309364d8a9bfa9c159d6239d            10850 piduino/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEELQ8ZrLnMIW7waF+fxsw5f5yUR7cFAmsxCsQACgkQxsw5f5yU
+R7eW+BAAqeqkRpoVfR169c01ppQ2fDQCuccTP7c/ovD/ehttIN2osarNSsdaZ0c2
+3/uV7paGUwA4WFmqFC+VANprm7gk9Aa5WzCmLN4Cyf/LRcaBtmKQyoEyb2wTtj72
+nLtmHI/yFdS3VVNvJpiPQtJCkOlQjdwVGfV5Fn5QRnpzy1uyFsr+iDcuj3wBpibb
+VnMxEGMj9F+CE+O/KZg0zTXTxNRLIDSZub/Kh1vfREpXd2USgG4GuByXRmBXZh2O
+NNZGY26cvdL9eF8h8xgwn0rH4Bzabb0aob9PwygntrcbaYyDVR9UbOMUHuRNSBRF
+b1wMsLhhtpFPIBUCTzIg637m+PPvtPPwOgk6a6l6ftmsiE3YskVk9+9QryqrqxG2
+vK/vOVXRd3sizRdShczPJU/AimVM3dGeK54H1b4BB3J3NRy0fmFwG1zaBsYNIRux
+vVTgtvjIRq9XPn/kkyFQNsUYUTDF1BxAFv62+7vDksvxzU6QGIVO1p+xpVFzfV+m
+SottJzrxKmyHLLJ/ozTJKJ+e00DC0rYV8jOcYoHdAr2giO0nPAp13z3xyCzFJXgv
+qUPHzyT36SydtlyYWGcRWwPDHg9Tp7FCDUPy2cpUDjjOkDubmbwbkJA4wK305/Lg
+IyoJ2DkXUk51GbrLFnk236gqrB02FkPIgFMIFBVrHZL4xkkweOSIdQQBFgoAHRYh
+BFE+EvSwiIp6T0/mNBNcf4eO7KaVBQJrMQrEAAoJEBNcf4eO7KaVE2sA/08pEwP0
+PU9JDjL4hNlKphrGRWZHgeOmwhjE+Q9V1IvjAP4mon45nbmI4VA8G1iTJ/Czb+Bm
+SGiin++6UgdEChs5CA==
+=Hgno
+-----END PGP SIGNATURE-----

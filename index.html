@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piduino APT repository</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222;background:#fff}
+pre{background:#f3f4f6;padding:1rem;overflow-x:auto;border-radius:6px}
+@media(prefers-color-scheme:dark){body{color:#ddd;background:#16181c}pre{background:#24272d}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<h1>Piduino APT repository</h1>
+<p>Debian packages for <a href="https://github.com/epsilonrt/piduino">Piduino</a>,
+<a href="https://github.com/epsilonrt/mbpoll">mbpoll</a> and related projects.</p>
+<h2>Installation</h2>
+<pre>sudo apt install wget gpg lsb-release
+wget -qO- https://apt.piduino.org/piduino-key.asc | gpg --dearmor | sudo tee /usr/share/keyrings/piduino-archive-keyring.gpg &gt;/dev/null
+echo "deb [signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.piduino.org $(lsb_release -cs) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
+sudo apt update</pre>
+<p>Check the key fingerprint:</p>
+<pre>gpg --show-keys /usr/share/keyrings/piduino-archive-keyring.gpg
+2D0F 19AC B9CC 216E F068  5F9F C6CC 397F 9C94 47B7</pre>
+<h2>Supported releases</h2>
+<ul>
+<li>Debian 13 trixie: amd64, arm64</li>
+<li>Debian 12 bookworm: amd64, arm64, armhf</li>
+</ul>
+<p>The same releases of Raspberry Pi OS are supported. 32-bit trixie (armhf) is not available yet.</p>
+<p><strong>Raspberry Pi 1, Zero and Zero W (ARMv6) are not supported yet:</strong> the armhf
+packages need an ARMv7 processor, that is a Raspberry Pi 2, Zero 2 W or later.
+Do not add this repository on an ARMv6 board for now.</p>
+<p>Older Debian releases and Ubuntu are no longer published: on these systems,
+remove <code>/etc/apt/sources.list.d/piduino.list</code>.</p>
+</body>
+</html>

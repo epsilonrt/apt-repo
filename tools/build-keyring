@@ -1,0 +1,30 @@
+#!/bin/bash
+# Build the piduino-archive-keyring package from piduino-key.asc into the pool.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+VERSION=${1:-$(date +%Y.%m.%d)}
+NAME=piduino-archive-keyring
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+chmod 755 "$TMP"
+install -d "$TMP/pkg/DEBIAN" "$TMP/pkg/usr/share/keyrings"
+gpg --dearmor < piduino-key.asc > "$TMP/pkg/usr/share/keyrings/$NAME.gpg"
+chmod 644 "$TMP/pkg/usr/share/keyrings/$NAME.gpg"
+cat > "$TMP/pkg/DEBIAN/control" <<END
+Package: $NAME
+Version: $VERSION
+Architecture: all
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Section: misc
+Priority: optional
+Homepage: https://github.com/epsilonrt/apt-repo
+Description: signing keys of the Piduino APT repository
+ Keeps the keys that sign http://apt.piduino.org up to date through apt upgrade.
+END
+deb="${NAME}_${VERSION}_all.deb"
+dpkg-deb --root-owner-group --build "$TMP/pkg" "$TMP/$deb" >/dev/null
+for dir in pool/*/*/*/; do
+  # A published version must never change
+  if [ -e "$dir$deb" ]; then echo "error: $dir$deb already exists, use a newer version" >&2; exit 1; fi
+done
+for dir in pool/*/*/*/; do install -m 644 "$TMP/$deb" "$dir$deb"; done
+echo "built $deb"

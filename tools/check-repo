@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Read-only checks of the repository before publication. Exit 1 on error."""
+import bz2, functools, glob, gzip, hashlib, io, os, re, subprocess, sys, tarfile, tempfile
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..'))
+MAX_SITE = 1_000_000_000   # GitHub Pages site limit
+WARN_SITE = 800_000_000
+MAX_FILE = 100_000_000     # GitHub file limit
+errors = []
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for block in iter(lambda: f.read(1 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def read(path):
+    with open(path, 'rb') as f:
+        return f.read()
+
+
+def stanzas(raw):
+    for text in raw.decode().strip().split('\n\n'):
+        fields = dict(l.split(':', 1) for l in text.splitlines() if l[:1] not in (' ', '\t') and ':' in l)
+        if 'Filename' in fields:
+            yield {k: v.strip() for k, v in fields.items()}
+
+
+# Start of the ARM build attributes: optional Tag_CPU_name (5), then Tag_CPU_arch (6)
+ARM_ATTRIBUTES = re.compile(rb'aeabi\0\x01.{4}(?:\x05[^\0]*\0)?\x06(.)', re.S)
+ARMV6_OK = {0, 1, 2, 3, 4, 5, 6, 7, 9}   # up to v6, v6KZ and v6K; 8 is v6T2, 10 is v7
+
+
+def not_armv6(deb):
+    """Names of the ELF files of a package that are not known to run on ARMv6."""
+    raw = subprocess.run(['dpkg-deb', '--fsys-tarfile', deb], stdout=subprocess.PIPE, check=True).stdout
+    bad = []
+    with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
+        for member in tar:
+            data = tar.extractfile(member).read() if member.isfile() else b''
+            if data[:4] == b'\x7fELF':
+                found = ARM_ATTRIBUTES.search(data)
+                if not found or found[1][0] not in ARMV6_OK:
+                    bad.append(member.name)
+    return bad
+
+
+def compare_versions(a, b):
+    if a == b:
+        return 0
+    return 1 if subprocess.run(['dpkg', '--compare-versions', a, 'gt', b]).returncode == 0 else -1
+
+
+files = [os.path.join(d, f) for d, sub, fs in os.walk(ROOT) if '.git' not in d.split(os.sep) for f in fs]
+debs = [f for f in files if f.endswith('.deb')]
+with ThreadPoolExecutor() as pool:
+    sums = dict(zip(debs, pool.map(digest, debs)))
+
+keyring = tempfile.NamedTemporaryFile(suffix='.gpg')
+keyring.write(subprocess.run(['gpg', '--dearmor'], stdin=open(f'{ROOT}/piduino-key.asc'), stdout=subprocess.PIPE, check=True).stdout)
+keyring.flush()
+
+
+def gpgv(*args):
+    return subprocess.run(['gpgv', '--keyring', keyring.name, *args], capture_output=True).returncode == 0
+
+
+referenced = set()
+configured = {l.split()[0] for l in open(f'{ROOT}/conf/suites') if l.strip() and l[0] != '#'}
+published = set(os.listdir(f'{ROOT}/dists'))
+if configured != published:
+    errors.append(f'conf/suites and dists differ: {sorted(configured ^ published)}')
+for suite in sorted(published):
+    base, count, before = f'{ROOT}/dists/{suite}', 0, len(errors)
+    if not gpgv(f'{base}/InRelease'):
+        errors.append(f'{suite}: bad InRelease signature')
+    if not gpgv(f'{base}/Release.gpg', f'{base}/Release'):
+        errors.append(f'{suite}: bad Release.gpg signature')
+    release = read(f'{base}/Release').decode()
+    signed = read(f'{base}/InRelease').decode().split('\n\n', 1)[1].split('-----BEGIN PGP SIGNATURE')[0]
+    if signed.strip() != release.strip():
+        errors.append(f'{suite}: InRelease and Release differ')
+    listed = {}
+    for h, size, name in re.findall(r'^ ([0-9a-f]{64}) +(\d+) (\S+)$', release, re.M):
+        listed[name] = (h, int(size))
+    for name, (h, size) in listed.items():
+        path = f'{base}/{name}'
+        if name == 'Release':   # old apt-ftparchive runs listed the file itself
+            continue
+        if not os.path.exists(path) or os.path.getsize(path) != size or digest(path) != h:
+            errors.append(f'{suite}: index does not match Release: {name}')
+    indexes = glob.glob(f'{base}/*/binary-*/Packages')
+    for index in indexes:
+        raw, rel = read(index), os.path.relpath(index, base)
+        for name in (rel, rel + '.gz', rel + '.bz2'):
+            if name not in listed:
+                errors.append(f'{suite}: not listed in Release: {name}')
+        if gzip.decompress(read(index + '.gz')) != raw or bz2.decompress(read(index + '.bz2')) != raw:
+            errors.append(f'{suite}: compressed index differs: {rel}')
+        for pkg in stanzas(raw):
+            count += 1
+            path = os.path.normpath(f"{ROOT}/{pkg['Filename']}")
+            referenced.add(path)
+            if sums.get(path) != pkg.get('SHA256') or path not in sums:
+                errors.append(f"{suite}: missing or altered: {pkg['Filename']}")
+    if not indexes:
+        errors.append(f'{suite}: no Packages index')
+    print(f"{suite:10} {count:4} packages  {'OK' if len(errors) == before else 'FAILED'}")
+
+armv6 = {l.strip() for l in open(f'{ROOT}/conf/armv6') if l.strip() and l[0] != '#'}
+builds = {}
+for path in debs:
+    name, version, _ = os.path.basename(path).split('_')
+    if os.path.basename(os.path.dirname(path)) == 'armhf' and name in armv6:
+        builds.setdefault(name, {})[version] = path
+for name in sorted(armv6):
+    if name not in builds:
+        errors.append(f'conf/armv6: no armhf package: {name}')
+        continue
+    latest = max(builds[name], key=functools.cmp_to_key(compare_versions))
+    for member in not_armv6(builds[name][latest]):
+        errors.append(f'{name} {latest} armhf does not run on ARMv6: {member}')
+
+for path in sorted(set(debs) - referenced):
+    errors.append(f'not in any index: {os.path.relpath(path, ROOT)}')
+for path in files:
+    rel = os.path.relpath(path, ROOT)
+    if os.path.islink(path):
+        errors.append(f'symbolic link: {rel}')
+        continue
+    if os.path.getsize(path) > MAX_FILE:
+        errors.append(f'file over 100 MB: {rel}')
+    if not path.endswith('.deb') and re.search(rb'-----BEGIN [A-Z ]*PRIVATE KEY', read(path)):
+        errors.append(f'PRIVATE KEY found: {rel}')
+size = sum(os.path.getsize(f) for f in files if not os.path.islink(f))
+print(f'site size: {size / 1e6:.0f} MB of {MAX_SITE / 1e6:.0f} MB')
+if size > MAX_SITE:
+    errors.append('site is over the GitHub Pages limit')
+elif size > WARN_SITE:
+    print('warning: getting close to the GitHub Pages limit')
+for e in errors[:50]:
+    print('ERROR', e)
+print('FAILED: %d error(s)' % len(errors) if errors else 'ALL CHECKS PASSED')
+sys.exit(bool(errors))

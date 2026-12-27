@@ -1,0 +1,69 @@
+#!/bin/bash
+# Rebuild and sign the indexes of the given suites (default: all).
+# Suites whose package lists did not change keep their current signature.
+set -euo pipefail
+
+# Let gpg-agent ask for the passphrase on this terminal
+if [ -t 0 ]; then GPG_TTY=$(tty); export GPG_TTY; fi
+COMPONENT=piduino
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+DRY_RUN=0 FORCE=0 SUITES=()
+
+usage() { echo "usage: $0 [--dry-run] [--force] [suite...]" >&2; exit 2; }
+for arg in "$@"; do
+  case $arg in
+    --dry-run) DRY_RUN=1 ;;
+    --force) FORCE=1 ;;
+    -*) usage ;;
+    *) SUITES+=("$arg") ;;
+  esac
+done
+for cmd in apt-ftparchive gpg gzip bzip2; do
+  command -v "$cmd" >/dev/null || { echo "error: $cmd is not installed" >&2; exit 1; }
+done
+
+cd "$ROOT"
+# APT_SIGN_KEYS (space-separated fingerprints) overrides conf/signing-keys
+SIGNERS=()
+for key in ${APT_SIGN_KEYS:-$(grep -vE '^(#|$)' conf/signing-keys)}; do SIGNERS+=(--local-user "$key!"); done
+[ ${#SIGNERS[@]} -gt 0 ] || { echo "error: no signing key" >&2; exit 1; }
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+[ ${#SUITES[@]} -gt 0 ] || mapfile -t SUITES < <(awk '!/^#/ && NF {print $1}' conf/suites)
+
+for suite in "${SUITES[@]}"; do
+  read -r pool archs < <(awk -v s="$suite" '!/^#/ && $1 == s {print $2, $3}' conf/suites) ||
+    { echo "error: unknown suite: $suite" >&2; exit 1; }
+  new="$TMP/$suite"; pids=()
+  for arch in ${archs//,/ }; do
+    mkdir -p "$new/$COMPONENT/binary-$arch"
+    [ -d "pool/$pool/$COMPONENT/$arch" ] ||
+      { echo "error: missing pool/$pool/$COMPONENT/$arch" >&2; exit 1; }
+    apt-ftparchive packages "pool/$pool/$COMPONENT/$arch/" \
+      > "$new/$COMPONENT/binary-$arch/Packages" & pids+=($!)
+  done
+  for pid in "${pids[@]}"; do wait "$pid"; done
+
+  changed=0
+  for f in "$new/$COMPONENT"/*/Packages; do
+    cmp -s "$f" "dists/$suite/${f#"$new"/}" || changed=1
+  done
+  if [ $changed = 0 ] && [ $FORCE = 0 ]; then echo "$suite: unchanged"; continue; fi
+  if [ $DRY_RUN = 1 ]; then echo "$suite: would be rebuilt and signed"; continue; fi
+
+  for f in "$new/$COMPONENT"/*/Packages; do gzip -9nk "$f"; bzip2 -k "$f"; done
+  apt-ftparchive \
+    -o "APT::FTPArchive::Release::Origin=Piduino repository" \
+    -o "APT::FTPArchive::Release::Label=apt.piduino.org" \
+    -o "APT::FTPArchive::Release::Suite=$suite" \
+    -o "APT::FTPArchive::Release::Architectures=${archs//,/ }" \
+    -o "APT::FTPArchive::Release::Components=$COMPONENT" \
+    release "$new" > "$TMP/Release"
+  mv "$TMP/Release" "$new/Release"
+  gpg --batch "${SIGNERS[@]}" --digest-algo SHA512 --clearsign -o "$new/InRelease" "$new/Release"
+  gpg --batch "${SIGNERS[@]}" --digest-algo SHA512 -ab -o "$new/Release.gpg" "$new/Release"
+  # Replace the published suite only once everything above succeeded
+  mkdir -p "dists/$suite"
+  rsync -a --checksum --delete "$new/" "dists/$suite/"
+  chmod -R u=rwX,go=rX "dists/$suite"
+  echo "$suite: rebuilt and signed"
+done

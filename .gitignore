@@ -1,0 +1,13 @@
+# Never publish secrets
+*.gpg.key
+*.sec
+*secret*
+*private*
+.env
+.netrc
+*~
+*.tmp
+
+# Local working notes
+CLAUDE.local.md
+.claude/

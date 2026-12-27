@@ -1,0 +1,20 @@
+#!/bin/bash
+# Run once on the maintainer's machine: create the signing subkey, publish the
+# new public key, build the keyring package and sign the indexes with both keys.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+PRIMARY=$(grep -vE '^(#|$)' conf/signing-keys | head -1)
+if [ -t 0 ]; then GPG_TTY=$(tty); export GPG_TTY; fi
+[ "$(grep -cvE '^(#|$)' conf/signing-keys)" = 1 ] || { echo "error: a signing subkey is already configured" >&2; exit 1; }
+
+subkeys() { gpg --list-keys --with-colons --with-subkey-fingerprint "$PRIMARY" | awk -F: '/^sub/{s=$12} /^fpr/ && s ~ /s/{print $10} /^fpr/{s=""}' | sort; }
+before=$(subkeys)
+gpg --quick-add-key "$PRIMARY" ed25519 sign 2y
+new=$(comm -13 <(echo "$before") <(subkeys))
+[ "$(wc -w <<<"$new")" = 1 ] || { echo "error: cannot identify the new subkey" >&2; exit 1; }
+echo "new signing subkey: $new"
+echo "$new" >> conf/signing-keys
+gpg --armor --export "$PRIMARY" > piduino-key.asc
+tools/build-keyring
+tools/update-index
+tools/check-repo

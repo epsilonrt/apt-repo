@@ -1,0 +1,6 @@
+# suite     pool       architectures
+# Packages are built on the old Debian release and shared by both suites.
+# trixie/armhf is left out: the 64-bit time_t transition makes bookworm armhf
+# packages uninstallable there. It needs its own build.
+bookworm    bookworm   amd64,armhf,arm64
+trixie      bookworm   amd64,arm64

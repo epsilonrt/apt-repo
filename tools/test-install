@@ -1,0 +1,51 @@
+#!/bin/bash
+# Simulate the installation of the latest version of every package on each
+# suite and architecture, against the real Debian indexes. Needs no root access.
+# When Debian has a newer version, apt prefers it: that version is tested instead.
+set -euo pipefail
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+MIRROR=${DEBIAN_MIRROR:-http://deb.debian.org/debian}
+DEBIAN_KEYRING=/usr/share/keyrings/debian-archive-keyring.gpg
+[ -r $DEBIAN_KEYRING ] || { echo "error: install debian-archive-keyring" >&2; exit 1; }
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+
+check() { # suite pool arch
+  local suite=$1 pool=$2 arch=$3 d="$TMP/$1-$3" failed=0 name version out candidate
+  mkdir -p "$d"/{repo,state/lists/partial,cache/archives/partial,etc/apt.conf.d,etc/preferences.d,etc/trusted.gpg.d}
+  : > "$d/status"
+  ln -s "$ROOT/pool" "$d/repo/pool"
+  (cd "$ROOT" && apt-ftparchive packages "pool/$pool/piduino/$arch/") > "$d/repo/Packages"
+  cat > "$d/etc/sources.list" <<END
+deb [signed-by=$DEBIAN_KEYRING] $MIRROR $suite main contrib non-free
+deb [trusted=yes] copy:$d/repo ./
+END
+  local opts=(-o "Dir::Etc=$d/etc" -o Dir::Etc::sourceparts=/dev/null -o "Dir::State=$d/state"
+    -o "Dir::State::status=$d/status" -o "Dir::Cache=$d/cache" -o "APT::Architecture=$arch"
+    -o "APT::Architectures=$arch" -o Acquire::Languages=none -o APT::Install-Recommends=false)
+  if ! out=$(apt-get "${opts[@]}" update 2>&1) || grep -qE '^(E|W):' <<<"$out"; then
+    echo "$suite/$arch: cannot update"; echo "$out" | grep -E '^(E|W):' || true; return 1
+  fi
+  while read -r name version; do
+    candidate=$(apt-cache "${opts[@]}" policy "$name" | awk '/Candidate:/{print $2}')
+    if dpkg --compare-versions "$candidate" gt "$version"; then
+      echo "$suite/$arch: $name $version is superseded by $candidate from Debian"
+      version=$candidate
+    fi
+    if ! out=$(apt-get "${opts[@]}" -s install "$name=$version" 2>&1); then
+      failed=1
+      echo "$suite/$arch: NOT INSTALLABLE $name $version"
+      grep -E 'Depends:|Conflicts:|^E:' <<<"$out" | sed 's/^ */    /' | head -4
+    fi
+  done < <(awk '/^Package:/{p=$2} /^Version:/{print p, $2}' "$d/repo/Packages" | sort -k1,1 -k2,2Vr | sort -u -k1,1)
+  [ $failed = 1 ] || echo "$suite/$arch: all packages installable"
+  return $failed
+}
+
+pids=() n=0 status=0
+while read -r suite pool archs; do
+  for arch in ${archs//,/ }; do
+    n=$((n + 1)); check "$suite" "$pool" "$arch" > "$TMP/$n.log" & pids+=($!)
+  done
+done < <(grep -vE '^(#|$)' "$ROOT/conf/suites")
+for i in "${!pids[@]}"; do wait "${pids[$i]}" || status=1; cat "$TMP/$((i + 1)).log"; done
+exit $status

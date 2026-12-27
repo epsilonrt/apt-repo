@@ -1,0 +1,888 @@
+Package: libmodbusepsi-dev
+Architecture: armhf
+Version: 3.1.4-5
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 172
+Depends: libmodbusepsi5 (= 3.1.4-5)
+Replaces: libmodbus-dev
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi-dev_3.1.4-5_armhf.deb
+Size: 103142
+MD5sum: 2a6dd010e8c49ce248b65a7ae75963d6
+SHA1: b928c9a00c157bc30d508fd52d8eb9a8c39e6351
+SHA256: 1e3504eea5049ae1a4142939a6c8776fb5b95abfeec7ba5ebd0e4aada99fde42
+SHA512: 1fbce03d99c095b8200a7bf5f650a6116548bbf5594cee67e0159181f02712374d629a3478f44d937519e65e9da42e392ca5b07b85df471799641aa15d77395e
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbusepsi-dev
+Architecture: armhf
+Version: 3.1.6-5
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 175
+Depends: libmodbusepsi5 (= 3.1.6-5)
+Replaces: libmodbus-dev
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi-dev_3.1.6-5_armhf.deb
+Size: 105348
+MD5sum: 43452f91b346f9f29ec26ccdf1279828
+SHA1: 5153074544d68d593d2771e1b2706495c79cc230
+SHA256: ffbdba18f735fb82bc58a6e72190fa235c19d5858e96a95baab20409db499f59
+SHA512: b65f01e446da53095ac94c2789d6244238f9a2a25c6b6b4ab95e18508c178e7bcc8f6b2a5888cfccdab3108969bc24941f127f6130078fdd0b42a4d659e7f315
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbusepsi5-dbgsym
+Architecture: armhf
+Version: 3.1.4-5
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: extra
+Section: debug
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 61
+Depends: libmodbusepsi5 (= 3.1.4-5)
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi5-dbgsym_3.1.4-5_armhf.deb
+Size: 43532
+MD5sum: 59ab436d15976dc1d7eabe6e4d697368
+SHA1: 6a109a7451fe29c17fee1f87c0502333438e20d3
+SHA256: 4684eb66dc13b987eac0014e7a131edf9965f9be0bed8a31d90338773395a36a
+SHA512: 20c3ce11ec91172495ac78a37dc042a64e81eed65637e0d26e51dc8b7e8434a397a27261f6804db2c92742004c4b277ada1bf14670b31f1f53102d9dc40db302
+Homepage: http://libmodbus.org/
+Description: Debug symbols for libmodbusepsi5
+Build-Ids: e60363ebf06799411c98ab75716b602f545bf91f
+
+Package: libmodbusepsi5-dbgsym
+Architecture: armhf
+Version: 3.1.6-5
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: extra
+Section: debug
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 62
+Depends: libmodbusepsi5 (= 3.1.6-5)
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi5-dbgsym_3.1.6-5_armhf.deb
+Size: 43886
+MD5sum: 317d441d1970ed4e79713b1e40f5f7b1
+SHA1: a9eb3c58574a5ffc21f46d92e6a998f7b60064e8
+SHA256: c526bfdd39bc662b128568516f92997e79e050a64e359d67d42da6d8fec89fad
+SHA512: 39ba475954407b33ecb81186ab51d63e31f17db2313903b50c19e0aa4944633ee48153dadcf7576b9438627077bd8ed89977cc4542a18579dc4ec08b12feaeae
+Homepage: http://libmodbus.org/
+Description: Debug symbols for libmodbusepsi5
+Build-Ids: 644f1bf9b72af15c6dbbb1e094dea9daec8f6813
+
+Package: libmodbusepsi5
+Architecture: armhf
+Version: 3.1.4-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 63
+Depends: libc6 (>= 2.15)
+Replaces: libmodbus5
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi5_3.1.4-5_armhf.deb
+Size: 29154
+MD5sum: e758f74dfc844690393892560837e5b7
+SHA1: 106ce33537c7bb758270be960ba34e1d764be589
+SHA256: 51b343a3bc3a551b920543b8b326e72751a546c824335a857bf74db139a008b5
+SHA512: 7633e9b4b88eec1869cb3022ba36a4c75358549d3e0da3d5450be9736afbb617ea6e0b03f90474509b62765451d877a2ddf5cda5d72ae6c29015393f0b7c3907
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
+Package: libmodbusepsi5
+Architecture: armhf
+Version: 3.1.6-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 65
+Depends: libc6 (>= 2.15)
+Replaces: libmodbus5
+Filename: pool/bookworm/piduino/armhf/libmodbusepsi5_3.1.6-5_armhf.deb
+Size: 30156
+MD5sum: c018c5a151de0ea105d41b20ddb711bb
+SHA1: 3c78ead893625fd8963d2d8f2dfe3ee89f8acede
+SHA256: ec4f95cd3c6a509791f5491fe1ba1b4d4f4cc71162984a651bdd446171469cca
+SHA512: b82dcb86ee50f2328b4ba07e00c3a0a010a73a1b8f29f0cefed0e62fd6a73edfa1e6b65d79100d97b63e005a56317d6deb6e102f7939ac735d4223c678c1b76c
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
+Package: libmodbuspp-dev
+Architecture: armhf
+Version: 1.1.40
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 297
+Depends: libmodbuspp (= 1.1.40),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.6)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-dev_1.1.40_armhf.deb
+Size: 66008
+MD5sum: 51a8e6edc6b28596e5b036fcb5fdc41d
+SHA1: 3dd3c16b86f4c64f80007c6e5dfd2c316f3adb0d
+SHA256: d5cc1dae3e7cd2e76ac67353811402d75f5aa7e19167993888040eaba5893493
+SHA512: f11fe9a57e30fe062cec3ecc0f0ebfae157ed6afb7365692a00cc4947c2009d878bb1596a3c3505bea5226a0d3bd8053acb9f6a2af211cd28909b1c6ac70b186
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-dev
+Architecture: armhf
+Version: 1.1.8
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 283
+Depends: libmodbuspp (= 1.1.8),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.4)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-dev_1.1.8_armhf.deb
+Size: 63356
+MD5sum: 61f5e32f9c24c0f4a543a875a2288cac
+SHA1: 27103cc8b9832085d71d523e0f86ad4e92c45682
+SHA256: 60d6dcc60de702785fbc00747e4766cd740bf2c7490978a51cbfa6d3c298a26f
+SHA512: 43a96c44741359dbbe842a185ac0e0a197d2f868f4b867bd06d4772c4dfc4566ce336968bf6a99390d84dd61974a690d124066d84f2fa0f2d8cfeff1e80c0186
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-dev
+Architecture: armhf
+Version: 1.1.9
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 283
+Depends: libmodbuspp (= 1.1.9),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.4)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-dev_1.1.9_armhf.deb
+Size: 63360
+MD5sum: df084d37238644f3fff5d89b2c27ad85
+SHA1: d65b7219b6c97dc10a57028cd031770332432f8f
+SHA256: fe1c783fc076599d461ab2c5a349c89ec60b46c85058adb2263843a82496476f
+SHA512: 8c1a2951059b5eee6be7b3a1fd9088cbf6ebf92fde863768afcfd3f2502a6ba812c3ba72bdbaba8ed4e47cacbec9c56479b3fec93980cb1cdfcec4833f4c3145
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-doc
+Architecture: armhf
+Version: 1.1.40
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3354
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-doc_1.1.40_armhf.deb
+Size: 952002
+MD5sum: a2e1f7a80277d980d70a4f40e4e5e4d0
+SHA1: 44c84819ab3a154575578abbd47d77a3b4096bb9
+SHA256: 2f75e971507520dfa4f560ad5356173e6cd32a3a9fb0e165c0306eb6d1888929
+SHA512: ed772aa975aa1aeded74a0c2cfafac638ade3060474b61c698d5206ec0c71b10406d8084ea462ba465095213c05f56fcc3a4d02910d52549781628ce8571484e
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp-doc
+Architecture: armhf
+Version: 1.1.8
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3078
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-doc_1.1.8_armhf.deb
+Size: 892056
+MD5sum: f55de2c45cea9b46ec998d892d65facc
+SHA1: 79597d8d2275886e5b225ca5aa340e1f50d83893
+SHA256: 74b5ea8ac20e427804986985133c73460f1ba6b2f497273e056a7a74bb5a012f
+SHA512: 4f1cd001c26f99dabc790eb38b216a6e28365cb14a4fcc148d547ba97001dce7f3bbc5d6eea5cb6c3ce0ce7afe3f08b81e0fb7e3a734b68b8259816062c58941
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp-doc
+Architecture: armhf
+Version: 1.1.9
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3081
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-doc_1.1.9_armhf.deb
+Size: 892022
+MD5sum: dc50954d64d41e8a50590c00e1ddf0cc
+SHA1: 6c113daf70007e0123bb023bf6725a475fb8864e
+SHA256: e7a2ee8e8a343390f7df8f872a6198b451604bc840f19aa76f3f60f7d94ab3d4
+SHA512: 12c15a2b083299abc23b4bcd345330b72cca3e564ee7cfaeefc7f6b71ac16afab6b16c57d1f3d3a4945c75ddb08f864b2502523b621039332940feb3d2aa437f
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp
+Architecture: armhf
+Version: 1.1.40
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1286
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.6)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp_1.1.40_armhf.deb
+Size: 161706
+MD5sum: 2095cd746cc558b21cbb50acda389925
+SHA1: e395331869048842ebdd090df9481553d7543507
+SHA256: 1416c60240c84d1296992c5d36a166327564e8db4a7561954a929d2139521ec3
+SHA512: 4e8989eafcada659b690dadb7fd83128a60fb5425f07a8d0f4d46163dd8d0c445b80f8417e2ae0f2c7486b097cf27035dffd488ebb216752315ee6c85c15dbf1
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: armhf
+Version: 1.1.8
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1092
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.4)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp_1.1.8_armhf.deb
+Size: 143446
+MD5sum: dd9927a106f60e5513410260b1c59f7b
+SHA1: d461a91ef8e1a3fa3f1900ea9ac081eb17139b8a
+SHA256: 32c774d8da16287aaf79ee9105435040d6f4cb76861ab8533372cfcda72f97be
+SHA512: e246bd3de8e113cecb65c396e18492f17986abdb6e767776814e3d46831576852124612a0f392071b058fb165d86e082466177975984264e50370616d0bbfbb3
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: armhf
+Version: 1.1.9
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1092
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.4)
+Filename: pool/bookworm/piduino/armhf/libmodbuspp_1.1.9_armhf.deb
+Size: 143444
+MD5sum: ccc828667f7e517e1e4b402ef7b95254
+SHA1: af89116280a481ad7cc347ac68058c5663a45321
+SHA256: 0b0adc90b400cfe4a58c3d945db91eaf90e314db5ebb2779ff09adc4a31e8939
+SHA512: c6db0eed2f972d2a89da718b8362f8a150054e3e9d467762b9db00009c5ff0ddc677135437273e8136e7a0970db13ef6b3854c909767fdd9c919b264202f2877
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: libpiduino-dev
+Architecture: armhf
+Version: 0.8.0
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 1067
+Depends: libpiduino (= 0.8.0),pkg-config,git-core,libcppdb-dev,libudev-dev
+Filename: pool/bookworm/piduino/armhf/libpiduino-dev_0.8.0_armhf.deb
+Size: 140838
+MD5sum: e19de9cf22cb9d2d5d651a6ebe7b85dd
+SHA1: 1cd5aacd080467c4641899c8d7dc3f62c3e7e9f1
+SHA256: 87a9e1190fdfcc4cb4ed0497ddf49b221f74f6f26680ceb6dd2a9ff860df0090
+SHA512: 80c1de15e94c6c275f762b37d4c4432044c99d51d08dfbdc67921be427aae1e6062a5f167cfa0b42dbcda6e5852c6cf00eff82f6c9a8aede26d2f9857a8888a2
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (development files)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the development files.
+
+Package: libpiduino-dev
+Architecture: armhf
+Version: 0.8.1
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 1067
+Depends: libpiduino (= 0.8.1),pkg-config,git-core,libcppdb-dev,libudev-dev
+Filename: pool/bookworm/piduino/armhf/libpiduino-dev_0.8.1_armhf.deb
+Size: 140844
+MD5sum: a85095460d6f0de5a4df05d0273f705d
+SHA1: 9e8289bfd7413e26ee256c023ca2fc41279316a8
+SHA256: 53b1a246480073b2d327072528f22f4b122825c259e14083eba2a738b6aff080
+SHA512: bba9ddf4a751df4c2d3e56d905a45bbe0f0ab426c8316cda305a622c787656c026addf5b368878e5be9b5cd2ccc76cdf25d74578f03400eb4111b07e56cce539
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (development files)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the development files.
+
+Package: libpiduino-dev
+Architecture: armhf
+Version: 0.8.2
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 1067
+Depends: libpiduino (= 0.8.2),pkg-config,git-core,libcppdb-dev,libudev-dev
+Filename: pool/bookworm/piduino/armhf/libpiduino-dev_0.8.2_armhf.deb
+Size: 140846
+MD5sum: 96acdddb29ea2cf26c60a4f8bb50cbc0
+SHA1: 8d6248fcde2cbdb85ba0bd367aa51b1e79abccfc
+SHA256: a5069ff3bf026f2676a8b70937d9e64f2b00c4835f7d68afbad6f1afbc5d8bef
+SHA512: 05f090a130169bcbb830f36e0a3359b00d8a414196ffbfcc3918ceb672f059d97c9f778dace0d6ffc28bad81e72f3f5f1492b2fbd7fc476c00041e79c15a4051
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (development files)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the development files.
+
+Package: libpiduino-doc
+Architecture: armhf
+Version: 0.8.0
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 14356
+Depends: libpiduino-dev (= 0.8.0)
+Filename: pool/bookworm/piduino/armhf/libpiduino-doc_0.8.0_armhf.deb
+Size: 2021338
+MD5sum: 71b78fde496bd90b08ba14e6e7e91275
+SHA1: 5e7f862a6f3d9616043e35bd07f8a0f127ab38ac
+SHA256: 3d66162faa9ac3c94a99dd0ae88b4dfaa4fca72b0aaea3de0602f27e8220d1c3
+SHA512: 9a30a11a1923cfa99193852dc780f48dde967e731eb05b62d8d6ebb344ca89f0e95788e8b0ef97c03ea3720075b540ac53849b915c0b60458bcc5644840e5da2
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (documentation)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the API documentation.
+
+Package: libpiduino-doc
+Architecture: armhf
+Version: 0.8.1
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 14356
+Depends: libpiduino-dev (= 0.8.1)
+Filename: pool/bookworm/piduino/armhf/libpiduino-doc_0.8.1_armhf.deb
+Size: 2021628
+MD5sum: b6dc3664db90cd9f2805dcb7430950d2
+SHA1: 000fcafc3af652c909f166c081431b04072205e2
+SHA256: f84e2299732c2a6aace0acc562ce9f7fa7644348859fc632388581af9738f454
+SHA512: 2a857bbd6d84e9b9e13841dfb6306f7c3e665a4f01048e8d1818181f039836c9bf4e8e91d0fc84f3e81218e9d9977e53f3813a175c0e2cbbd1ea8d429f22440d
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (documentation)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the API documentation.
+
+Package: libpiduino-doc
+Architecture: armhf
+Version: 0.8.2
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 14356
+Depends: libpiduino-dev (= 0.8.2)
+Filename: pool/bookworm/piduino/armhf/libpiduino-doc_0.8.2_armhf.deb
+Size: 2021364
+MD5sum: ad96b9a93856a696fbff59fcbc64d819
+SHA1: 29fc3adf335e2f8a364ee0fed16fa2da58a23b5a
+SHA256: 766be696cd1535d0647598fe3f861a4f97f5bdde876b6e5b2938cf86f58de117
+SHA512: 9a0d3bae33fc394b4cdb45e47d6b02fa362d1ee0c6b1fb2b0a6c5da1bb0e2f8f3f5e565e7b42183f033547490126c2bf0e787358e1c5cbc8122a4b288da1dff7
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (documentation)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the API documentation.
+
+Package: libpiduino
+Architecture: armhf
+Version: 0.8.0
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 2316
+Depends: libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1
+Filename: pool/bookworm/piduino/armhf/libpiduino_0.8.0_armhf.deb
+Size: 330284
+MD5sum: ec8a060572e6d3f10244bfcd342bff4f
+SHA1: d4c1a673b3e9aa39ad7b4361e2c9bbc7d6648db0
+SHA256: 8330482e0943177574622e5d06b251d7f084d991c8a623b8bece2905159a86bb
+SHA512: 7aa968a3cbcd3bd6614283f91d96197309d1a280b57a387f45b18f3a59f98e7353d290145fc4b366b77019138fa9aa5d2e3dca676b2f7246ac0438f16d167b0e
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (library)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the shared libriairie itself.
+
+Package: libpiduino
+Architecture: armhf
+Version: 0.8.1
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 2316
+Depends: libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1
+Filename: pool/bookworm/piduino/armhf/libpiduino_0.8.1_armhf.deb
+Size: 330318
+MD5sum: da3540e9343de3027348ce0ee02c31f7
+SHA1: 465959ffbfe3305caecdfad8840e36905f40b9b4
+SHA256: d52b34e0ca2820ef4ca6357849c56f2cbb905c3cdb1e78ce5ad633728171d40f
+SHA512: 4f92ba001830102b4938d0d411bef0841827d5b719fac0fefa45b286a70bc06081744d5f20678163b243741560ab4b28ea5f77438cad12fec555eb249ac41874
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (library)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the shared libriairie itself.
+
+Package: libpiduino
+Architecture: armhf
+Version: 0.8.2
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 2328
+Depends: libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1
+Filename: pool/bookworm/piduino/armhf/libpiduino_0.8.2_armhf.deb
+Size: 330698
+MD5sum: ad960d5b7d88e6fafa53eabf52c3599c
+SHA1: 98c4049a49420e7c3e16653c39d6a0c4f67b2aed
+SHA256: 9a91cc2edbffd74c39d5a1a471d6ddaa26a9fbba7c0eec771df4d8a094c6ef8f
+SHA512: f4f50665cd1de688fdf610945fd6eaf3c380c941cc2a149ecb82b0b554bd3dd3735cb1cf30d60c752567f759ca315f315fb6dcfcd963d6aef3cb8021f871250f
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (library)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the shared libriairie itself.
+
+Package: libpiphons-dev
+Architecture: armhf
+Version: 1.0.7
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 139
+Depends: libpiphons (= 1.0.7),pkg-config,git-core,libpiduino-dev (>= 0.3-45),libttspico-dev (>= 1.0),libasound2-dev (>= 1.1.3-5)
+Filename: pool/bookworm/piduino/armhf/libpiphons-dev_1.0.7_armhf.deb
+Size: 13396
+MD5sum: 76bde64e9b50ae639a5f2bf423626327
+SHA1: 08827dc6273d535787b49198aa4a0c9a45a2e6cb
+SHA256: 6c38452f7e6b9caa7c1d76e49d404c60f5d6f0ba3b12c607e96d9c26af5cad89
+SHA512: 3fae21a3c62046873245792ad47593cb63d5fb345d33920f107ac3feea552991523b9b1ff86c47ca258502d9b4b7cfa596906007a7ebbf15831dabe304ab3427
+Homepage: https://github.com/epsilonrt/piphons
+Description: libpiphons - libpiphons C++ library for PiPhons Shield (development files)
+  C++ library for Pi Phone Server Shield.
+  This package provides the development files.
+
+Package: libpiphons
+Architecture: armhf
+Version: 1.0.7
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 386
+Depends: libstdc++6,libpiduino (>= 0.3-45),libttspico0 (>= 1.0),libasound2 (>= 1.1.3-5)
+Filename: pool/bookworm/piduino/armhf/libpiphons_1.0.7_armhf.deb
+Size: 53780
+MD5sum: da51b825c81e80148fa7a6e0d6cd1014
+SHA1: 7d4fc3d028c7dbf88096ea4d8b574a747f9bc70e
+SHA256: 439938dc2babc0f2dffe2f849a476ba6f9c321bf131fde2a9375ad9d14d9635c
+SHA512: 5c95ffae4ab48bc3595c80d1c81f85d72ef931f5762152519f5e5a76969deef492ebe99a9d2fc1b8ba6ab1f2c82885d2ea6f4538a22563c770ac9bcd655cea44
+Homepage: https://github.com/epsilonrt/piphons
+Description: libpiphons - libpiphons C++ library for PiPhons Shield (library)
+  C++ library for Pi Phone Server Shield.
+  This package provides the shared libriairie itself.
+
+Package: radiohead-dev
+Architecture: armhf
+Version: 1.96.29
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 2490
+Depends: radiohead (= 1.96.29),pkg-config,git-core,libpiduino-dev (>= 0.5.4)
+Filename: pool/bookworm/piduino/armhf/libradiohead-dev_1.96.29_armhf.deb
+Size: 492316
+MD5sum: 4fa35a66d5dc52691a5bf1a597a49878
+SHA1: 3ee2289f8b787e7b66427d8f570ba50baea24f17
+SHA256: 354d2b743d5ab7748681efd7956b81eb7d44475e665ac130786adaed6b2fd788
+SHA512: e2f1af63d4c43d1ed9fce5513216e1c89cd4ed3a34e918494b0da82298999b3eab7b2319229cfa1c6a32290d571f0b4bd4645261e025fd47e6250db509222cbd
+Homepage: https://github.com/epsilonrt/radiohead
+Description: radiohead - Packet Radio library for embedded microprocessors (development files)
+  It provides a complete object-oriented library for sending and receiving
+  packetized messages via a variety of common data radios and other transports
+  on a range of embedded microprocessors.
+  This package provides the development files.
+
+Package: radiohead-doc
+Architecture: armhf
+Version: 1.96.29
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 9752
+Filename: pool/bookworm/piduino/armhf/libradiohead-doc_1.96.29_armhf.deb
+Size: 2639930
+MD5sum: 288ac70dbb2f216fc7952261ddb7c1f2
+SHA1: b910c275cd96416dd160d7fe04c67f44357f0060
+SHA256: 97607fc8738378906f71ae7164bdc56a4cea8089aafa8e3e6dbf23d2f927c5ee
+SHA512: a84153fe0a8d676002ea106ef29f6acc37e9d2a2991a1d43bd83f0f0b4f602e93faca760ddeb0e42e6c9b2356263d2220e36ec3fc3ae5043773e48ac86f9dbb4
+Homepage: https://github.com/epsilonrt/radiohead
+Description: radiohead - Packet Radio library for embedded microprocessors (documentation)
+  It provides a complete object-oriented library for sending and receiving
+  packetized messages via a variety of common data radios and other transports
+  on a range of embedded microprocessors.
+  This package provides the API documentation.
+
+Package: radiohead
+Architecture: armhf
+Version: 1.96.29
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 703
+Depends: libpiduino (>= 0.5.4)
+Filename: pool/bookworm/piduino/armhf/libradiohead_1.96.29_armhf.deb
+Size: 107692
+MD5sum: 837c3fa5f3a78b5afa828f940402d16b
+SHA1: 8a1fa5754f6066fac76ab24b73903bd55578670f
+SHA256: f9960151df67c0e124e143aa62d06a4d22bd22e77ff5fb6b18440db6134f437b
+SHA512: c0fd1995467d43effd4df602034da944dff38c5ec7e17bcadfd7d483d899c5c6017640bcd2325608311897ec4100ddc0fda051d26f848a8bdc3e1922d3e60188
+Homepage: https://github.com/epsilonrt/radiohead
+Description: radiohead - Packet Radio library for embedded microprocessors (library)
+  It provides a complete object-oriented library for sending and receiving
+  packetized messages via a variety of common data radios and other transports
+  on a range of embedded microprocessors.
+  This package provides the shared libriairie itself.
+
+Package: mbpoll
+Architecture: armhf
+Version: 1.4.12
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 38
+Depends: libmodbus5  (>= 3.1.4),libpiduino (>= 0.3.49)
+Filename: pool/bookworm/piduino/armhf/mbpoll_1.4.12_armhf.deb
+Size: 15512
+MD5sum: 357f8df76ddd413481a1a7102e014ccd
+SHA1: 9d03a51106df988c75a8539a6bbb3fd47abcf74c
+SHA256: 1ae060c6f6956c4ed6cdaf1d52dd9c6936cf814ad810850980b9c413ea0b8bb1
+SHA512: 45e1cebd5b7f188810f3e8d891b44b6a207de4d977c470ade1320749bff65454bc6ca702f7316aa57169e022231c3a08d1a8269872b46724f635df9c6f67ec1c
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+
+Package: mbpoll
+Architecture: armhf
+Version: 1.5.2
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 42
+Depends: libmodbus5  (>= 3.1.4),libpiduino (>= 0.5.22)
+Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.2_armhf.deb
+Size: 15782
+MD5sum: 83614eca8eac11d5ecfd5b63c2d101d1
+SHA1: ff2d49659e8681ef67dd757fc4a45ce130560d96
+SHA256: 564555f17fb817007f1e723e008ab2c69d38b37598a553e45d58a5042f2980f7
+SHA512: e90f695fa544e9b6c40bc1033a96b0434a20396421cc101fe12b1fe419a138a7dac6c2236e97b2ebfaa37ca164b00cbdaf81678c6b9ce14389d535ada37029c5
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+
+Package: piduino-archive-keyring
+Architecture: all
+Version: 2026.12.27
+Priority: optional
+Section: misc
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Filename: pool/bookworm/piduino/armhf/piduino-archive-keyring_2026.12.27_all.deb
+Size: 4396
+MD5sum: cd43921b22be126b7ea964ea540f6161
+SHA1: ce9186ff35dc26e056a7ef4a551da629c351e86d
+SHA256: ca1e1c593a0b3b910ee13bfd29ef730f2b62e6c8e3e905532ebba354d4a42bf0
+SHA512: 81ea6efaa664b15254d80e9e6a1b4583fe399ef586eeecbc8987449906f9339e53cf80deb7fe2bd53333cbef177f2d0e27cf3528b30961fa932dde465d6efd28
+Homepage: https://github.com/epsilonrt/apt-repo
+Description: signing keys of the Piduino APT repository
+ Keeps the keys that sign http://apt.piduino.org up to date through apt upgrade.
+
+Package: piduino-utils
+Architecture: armhf
+Version: 0.8.0
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 128
+Depends: libpiduino (= 0.8.0)
+Filename: pool/bookworm/piduino/armhf/piduino-utils_0.8.0_armhf.deb
+Size: 55248
+MD5sum: ed15a478de5226e5c1d57664b850ab97
+SHA1: e986580ecf3a037ec4c764a64d066253ea71989e
+SHA256: 3bc57f905a6362c0a26d52ead1cb6d7707a9ef72d261ce41a9b88419b655488c
+SHA512: 58be74ce669699bc6a87e442f37caac78baae78a7a41db4b793b5d795ea8fa4a8b2db83ce49701f5f47f461b9efcdae495c8922a7bb338c4981dab8322291488
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the command-line utilities.
+
+Package: piduino-utils
+Architecture: armhf
+Version: 0.8.1
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 128
+Depends: libpiduino (= 0.8.1)
+Filename: pool/bookworm/piduino/armhf/piduino-utils_0.8.1_armhf.deb
+Size: 55262
+MD5sum: 8dbe0d45b3d60321b5273b61017dc183
+SHA1: a5c276fa51f64b072c8d5a76892333017e8a602a
+SHA256: 5d1718936c5c2aa422d73b3a31a279c2398703f8b02916d49405d59e333c7f43
+SHA512: 27e5bd75cb0cf3ce08dcacc5c6637ebc096e3efea7132a3b6ee9dd96dab9f3b32bab0d698bcce7c4b1f2d2747c38665ada528b084aa79ad241a00a77c50afba5
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the command-line utilities.
+
+Package: piduino-utils
+Architecture: armhf
+Version: 0.8.2
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 128
+Depends: libpiduino (= 0.8.2)
+Filename: pool/bookworm/piduino/armhf/piduino-utils_0.8.2_armhf.deb
+Size: 55268
+MD5sum: 083cdeb0e7d757b84cb02b7b516dbfc5
+SHA1: 5f2b292286ee52f782bf372ce14680c0b637b07e
+SHA256: 6413d21e2ecf6009946031acd28366edb25e5b3d153f1ed1eb5b8e8ba6803675
+SHA512: 4d2249a76fdb06ce8e03773bf1217897a1e5c263d78faf50e9461258a5cbe0a20184631d1e7586f0de3b06deb7ac7a7b44eba629942e49e9c7f3645867316c12
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the command-line utilities.
+
+Package: qtex-simulator
+Architecture: armhf
+Version: 0.2.29
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 144
+Depends: libqt5gui5, libqt5widgets5, libgl1-mesa-dri, libpiduino, xauth
+Filename: pool/bookworm/piduino/armhf/qtex-simulator_0.2.29_armhf.deb
+Size: 50084
+MD5sum: 1a58d0daf7b152c9fcee524c3990abb5
+SHA1: 3524c6f46f594919938fe87466d9e53b50d75bf3
+SHA256: c8c720fa632c8db0432eb8a7215a4550c9cef29487e589aea0495c8165b6d79c
+SHA512: 1db87e34ec01bfedf1b83435917341f2938d58e9d40ce9367f2d4d4e769dba6819e056b3e14ea8adf7f4224bd3696013bc512bf9ed694fd27d2eb4211d494b64
+Homepage: https://github.com/epsilonrt/qtex-simulator
+Description: qtex-simulator - C2840X bus simulator
+  Simulator for test C2840X control panel.
+  Runs on all pi boards supported by piduino.
+  This package provides C2840X bus simulator.
+
+Package: qtex-simulator
+Architecture: armhf
+Version: 0.3.0
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 140
+Depends: libqt5gui5, libqt5widgets5, libgl1-mesa-dri, libpiduino, xauth
+Filename: pool/bookworm/piduino/armhf/qtex-simulator_0.3.0_armhf.deb
+Size: 50124
+MD5sum: 266b16f5e6dddc3a91e5f729f6c5a618
+SHA1: b64c32058ded6f07a9b07351df330be3731635a9
+SHA256: 4258006441b2c246b4af3229e0cbe95a7169aeb8b6856e710d898e26015d4810
+SHA512: 0ac1a17159e884a982f3eb4a1673dc0fbda23583dbed72117be16dd82d03d5cbf06ccfdabdbce700f4e575127dd872efb0e347f6967a796c9f6c034f688ddbd8
+Homepage: https://github.com/epsilonrt/qtex-simulator
+Description: qtex-simulator - C2840X bus simulator
+  Simulator for test C2840X control panel.
+  Runs on all pi boards supported by piduino.
+  This package provides C2840X bus simulator.
+
+Package: qtex-simulator-1
+Architecture: armhf
+Version: 1.1.1
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 206
+Depends: libqt5widgets5, libpiduino
+Filename: pool/bookworm/piduino/armhf/qtex-simulator_1.1.1_armhf.deb
+Size: 78136
+MD5sum: 79dfc5d5135f92a70abdcffc2ebbfa04
+SHA1: 4401e33d4a4246e3f32d9342038483a77a52ff0f
+SHA256: 9821fd83876b38ba1606265293879af5cd3497524a77f7fe4f12ecfa24edbef5
+SHA512: f8981d83f2c8a5361bb2ed55d5f719ddc511c0cd4bdb16477b46007171510e7bc0cb078abb0ce9f143878bbb655f4906a7c7bbd1ae502c27edc021e9bd15d183
+Homepage: https://github.com/epsilonrt/qtex-simulator
+Description: qtex-simulator built using CMake
+
+Package: ssniffer
+Architecture: armhf
+Version: 1.41
+Multi-Arch: foreign
+Priority: optional
+Section: comm
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 20
+Filename: pool/bookworm/piduino/armhf/ssniffer_1.41_armhf.deb
+Size: 6992
+MD5sum: ba4cf343a916e6c83eaf51d75ca7d5cc
+SHA1: d942fb1e15122f9082d526dc2cba1fed0242125f
+SHA256: 20145c5e11430b071eccd329ca1cd9127303d18fd59a81c25f4819064e57a7e9
+SHA512: 21d5fd77382f583c03e517ccd421ef9f8819087d81502f97ff59ee28788334482d9aea823c027d95f9254ce5867ffe81864592e74d69540fd868cdecd5cc3f71
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: Simple serial sniffer
+  This is a simple serial sniffer program supporting handshake lines
+  (using tty0tty module) with two working modes.
+  In normal mode the data is displayed on the console as in the figure below.
+  In ysplitter mode a third virtual port is connected and has access to
+  the data sent by the device port and by the control application.
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.3-0
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 46
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/armhf/tty0tty-dkms_1.3-0_all.deb
+Size: 8148
+MD5sum: 67fb7b1b1c9ac6d5a5d31da91961a2c3
+SHA1: eecaf205e690324c775d6b33775ad19601fe1202
+SHA256: 52f2be8430ec8d257757339655378a3feeb72983ed0622ed429c098869b8624b
+SHA512: 7bfdc5c1ebd8c716bfe433d9598fade7f3cf29d402ac51eda067cb5e63a085f7a771c7bee237c29a17ef24828be7c510715dfa2b91d3acfa66c7d30844519ea2
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.4-0
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 47
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/armhf/tty0tty-dkms_1.4-0_all.deb
+Size: 8792
+MD5sum: a58f702859f3dab996bd8442c334fdec
+SHA1: 83d560a491d36f7170944a1990d66fffbee8f455
+SHA256: 067cdd9b4dfb15ea3807dc34309766b667815823d814616d06fb35ca670d3c89
+SHA512: c21a40f3dd2ddafa8ca773dae893a255ff3ac934e55f4c14ecbbe909f1d905a9fa285f4f2a3eabc4c92768b58b4f4bf88ba2d3b594c7101f2b3c42a4aa635df7
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.41
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 46
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/armhf/tty0tty-dkms_1.41_all.deb
+Size: 9576
+MD5sum: 8939f006532749a4b272869010c24121
+SHA1: 3d37ff1a19d3a2c415bc57c9ef7bd6bf2f514d1a
+SHA256: 23d44f21e412b33e4f1ebe85fa88b1d0207cd7e93f4a40dfc426492ff0185a6e
+SHA512: c86f56c326698b43a040ea5d4ff99bd08cfc3b136ad0de73f8ff51dfafd5340e23a269eddf24a524d1729c36bbd0ff139fad524b4e696f39e53536bcfe07b9d9
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+

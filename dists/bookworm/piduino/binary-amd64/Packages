@@ -1,0 +1,503 @@
+Package: libmodbus-dev
+Architecture: amd64
+Version: 3.1.11-2~epsi12+1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbus
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Installed-Size: 122
+Depends: libmodbus5 (= 3.1.11-2~epsi12+1)
+Filename: pool/bookworm/piduino/amd64/libmodbus-dev_3.1.11-2~epsi12+1_amd64.deb
+Size: 20904
+MD5sum: 71ea7ffa2a4f3dc409734b8cfa374052
+SHA1: 090f8b7df4089775399628b42215160eed2370ac
+SHA256: 33013c854785f9104d298d084091964dd4d2690ec4436fee4a8c1ef87bf850dc
+SHA512: 75b0a5c2ad71385537387eddd0ccb4f467f4483fe480bf8984db7424c73ac03ac8b3dfe8256742fcf48157478452e7df7a50305bdf644f8bba12730082126cae
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbus5
+Architecture: amd64
+Version: 3.1.11-2~epsi12+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbus
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Installed-Size: 82
+Depends: libc6 (>= 2.14)
+Filename: pool/bookworm/piduino/amd64/libmodbus5_3.1.11-2~epsi12+1_amd64.deb
+Size: 33716
+MD5sum: bd6e379ac0ae4af20b320d08cac67d92
+SHA1: 776f953b78a46b2ed698ba0a629ee007bee39af9
+SHA256: 329cf027b31e03c962fbad851d6dc360350d12a12df24571c6e0d47ada8dbf0e
+SHA512: 5b7eac7faaca44647e8a2cad241fe327c9f8b2781ca296c55ab54b63bfefaa786e34e3dfda1eb82f26470d073e61ed2b09ee723fbfde07440e7d690f61f792f6
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
+Package: libmodbusepsi-dev
+Architecture: amd64
+Version: 3.1.4-5
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 172
+Depends: libmodbusepsi5 (= 3.1.4-5)
+Replaces: libmodbus-dev
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi-dev_3.1.4-5_amd64.deb
+Size: 103118
+MD5sum: 9909630aaefb86d4666b3172678d5a7b
+SHA1: 7776b66e547fa25b93ce78fe14155572c8adae55
+SHA256: 2e681bbac16f54c035bb00a7f772a10f7dce868b7d975af464882dea8e55c758
+SHA512: 85558d5b40d056fba6478aa8ff7de7e0d612d8f6aadde0230424950454d7884f31e58f784bd79326550162ef421b60e0461766c4bb89f629246a256ef9eaec2d
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbusepsi-dev
+Architecture: amd64
+Version: 3.1.6-5
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 175
+Depends: libmodbusepsi5 (= 3.1.6-5)
+Replaces: libmodbus-dev
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi-dev_3.1.6-5_amd64.deb
+Size: 105346
+MD5sum: 900a88987af8ab792479f80f2c63ed74
+SHA1: 6cab314ee3ab14779f91c1e8bd37169fb17ba41e
+SHA256: 77622ab0ccf0c12e2113a545b17e35072c4e061bf8b9e329aa6c7fa7115dec5f
+SHA512: cf919343032c81d10f084b59854ef414c4ea11b2bd939ef3ee75a626e9beeeabd58df6ee76cce5a6a608149c7977813455e349d0d92962c36e569a8eefe1977f
+Homepage: http://libmodbus.org/
+Description: development files for the Modbus protocol library (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the development files.
+
+Package: libmodbusepsi5-dbgsym
+Architecture: amd64
+Version: 3.1.4-5
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: extra
+Section: debug
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 61
+Depends: libmodbusepsi5 (= 3.1.4-5)
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi5-dbgsym_3.1.4-5_amd64.deb
+Size: 42690
+MD5sum: 325c4082fd992d5d926619bc5389b211
+SHA1: 404621d403093d155f7ba5493f0f106ef69e9bdd
+SHA256: 6edf6333b8b014c211bc7d3e7146be518dab0992eaf5cf882dc8d1bceab18770
+SHA512: e62f9d2c3de33e5edee85551c8663fc1ff917d327490901027900e992b0c4873893b5455153e9b2f9182b6ebb270fef662a0c8857944baf89d76263687778811
+Homepage: http://libmodbus.org/
+Description: Debug symbols for libmodbusepsi5
+Build-Ids: 55c160894f9bf6ad34e75a5344e0e9e528c9da82
+
+Package: libmodbusepsi5-dbgsym
+Architecture: amd64
+Version: 3.1.6-5
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: extra
+Section: debug
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 61
+Depends: libmodbusepsi5 (= 3.1.6-5)
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi5-dbgsym_3.1.6-5_amd64.deb
+Size: 43082
+MD5sum: 3c007e6c2125f3fb6deb4413cf4066ff
+SHA1: 7909ca86bf1121126f6c4b36b33fe47db801b6a8
+SHA256: 098f2c38bb82d65b898ed38148a69241edca52147cfc3a6f84dea934e806e49c
+SHA512: d8616a12957bbc2bb1706a38987d4fe1bf9c2528752a730aec0ffd6d93ba3ee397438af7b4eaef539f5025957f3930708faad731db50162a31a78d5a18af6532
+Homepage: http://libmodbus.org/
+Description: Debug symbols for libmodbusepsi5
+Build-Ids: b80c03fa65485b0fae5f064b11362115a87589b7
+
+Package: libmodbusepsi5
+Architecture: amd64
+Version: 3.1.4-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.15)
+Replaces: libmodbus5
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi5_3.1.4-5_amd64.deb
+Size: 31670
+MD5sum: f4405743222cdacde73ad0a711e4077b
+SHA1: ad88bcaa7a1eec903a557aa35bc06952c4050ade
+SHA256: 8084a58076367742643fc24b5f343678d3e7ed4d4296bde700e0e6929eb9d132
+SHA512: 94529c5d2d44eb905f90711b4a484a86787c093096f1fc03db9013a93a50b9b8655264e497ea26bcd9b5bab9917880827574b7314b7b3398fec2a3d6ec335bfa
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
+Package: libmodbusepsi5
+Architecture: amd64
+Version: 3.1.6-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmodbusepsi
+Maintainer: Pascal Jean (epsilonrt) <epsilonrt@gmail.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.15)
+Replaces: libmodbus5
+Filename: pool/bookworm/piduino/amd64/libmodbusepsi5_3.1.6-5_amd64.deb
+Size: 32692
+MD5sum: 97974a970e7695cba1c03ffbeba268d2
+SHA1: 03fc5dcfba18f26363b5c1ab8353e275fe3d573e
+SHA256: df733bc99642f8dfc6439d60c5af676b96a67f46d9ed99cc695a5727638446d9
+SHA512: 339fc57f8c5be947ee8b6491a4e25ec3c87940d834070b500d338bac3be4455e6524eed996e3635f4d0f6ef8f85c77ab7da4bb87505473620033986c0a74ecb2
+Homepage: http://libmodbus.org/
+Description: library for the Modbus protocol (epsilonrt version)
+ A Modbus library written in C, to send/receive data with a device which
+ respects the Modbus protocol. This library can use a serial port or an
+ Ethernet connection.
+ .
+ This package contains the shared library.
+
+Package: libmodbuspp-dev
+Architecture: amd64
+Version: 1.1.40
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 297
+Depends: libmodbuspp (= 1.1.40),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.6)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-dev_1.1.40_amd64.deb
+Size: 66046
+MD5sum: 69b9bb9b560c380577b8c613459ba857
+SHA1: 103a650e7c49ad5cf3d27e324506469b74685060
+SHA256: 6cfad6cb61eb1535af165eda8404cf5f4d6c87a630e318c717c8e71998e185c2
+SHA512: 766cf4ee1b878a960494da80155edd6331f583e8432ebb1a22c9b8582c08c03e86d4878dcf45cb49de5329e21f5e9fa9bdc1dacc0101bfe4869878ac3fcfa33e
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-dev
+Architecture: amd64
+Version: 1.1.8
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 283
+Depends: libmodbuspp (= 1.1.8),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-dev_1.1.8_amd64.deb
+Size: 63418
+MD5sum: ed0eb41d2fabf76698c164b366802205
+SHA1: 6d6a15c9d85aa37833b879c38eb522ac5d70b506
+SHA256: 4efffcf2fbf8b6d2f365a795edfa424e64539ed5e152431b1470d305e6b3cc69
+SHA512: be4ccf2ddca2044860b4b3e40cd4ecb8559963cc6bba9f7d2eb014a44186a6918933be43828ed10db998aed07bc9e7af4744c17b8d064c4033b26d8665f0f2b9
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-dev
+Architecture: amd64
+Version: 1.1.9
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 283
+Depends: libmodbuspp (= 1.1.9),pkg-config,git-core,libmodbusepsi-dev (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-dev_1.1.9_amd64.deb
+Size: 63454
+MD5sum: efc7aa7ec74b7a8c141169a3dc763e91
+SHA1: 5b5ecd71fb97618d6c33cd74521ee369e1b61eb6
+SHA256: b594859bef3b621d7c14a3c4581eeecf9bc2cf3e50bc1efcd4d6872ad4ad75c0
+SHA512: 6cdab4de556dcde8b0d225747260fbf88781cc027a85038c5abc29b4943e7d20568e029b1ce95cd2fdeb660652ee934baa3e24383bb7f340fbc60c67052b659a
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the development files.
+
+Package: libmodbuspp-doc
+Architecture: amd64
+Version: 1.1.40
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3443
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-doc_1.1.40_amd64.deb
+Size: 998846
+MD5sum: f37acd1bb370163f80cc408730e2e288
+SHA1: e53240f745deca7fd5d1a8239c246f4f5fe84b17
+SHA256: 9fbd1fc54a3f4b585a4d1525091fa215b533ae924963d03c602903143c384f8d
+SHA512: 98645a2c3d9336a35605aff36bacc0b1a0ebb272c729dde7a429b435243bdff298a09baa65cc0aaf5fc1cac5ade49c0c84cbf5bf3edbeb8515bafd0dda402535
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp-doc
+Architecture: amd64
+Version: 1.1.8
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3176
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-doc_1.1.8_amd64.deb
+Size: 937322
+MD5sum: 8601cdf35901120405b09418a2c89dbd
+SHA1: f37e2fbf2f7c83e42836f0106e18c163c15afa90
+SHA256: 20d63578ad3aa1e620d9322eccdfa1e7a5380ec915a88948dffe34ebe2475ace
+SHA512: c61ddf5e9086594db423e8d33a90305b10c08a04cbda9f16d6bdfa8817b2381d5614f007b12cb39a80e2e2356889fc1a73ec446914aad31c4d54397fa711fefb
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp-doc
+Architecture: amd64
+Version: 1.1.9
+Priority: optional
+Section: libdevel
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 3131
+Filename: pool/bookworm/piduino/amd64/libmodbuspp-doc_1.1.9_amd64.deb
+Size: 936808
+MD5sum: e5e5b512607d864cda99ae63c3281563
+SHA1: d6f41f5abe6d08d1c65d939c43ac37fa0877679d
+SHA256: ecb39fe5b7fa5e2475154aac95aa813f5cdda2ba8aad0a0aea03a7c6a7b397ff
+SHA512: f00e38fa16f2fe25c308df51b4df8cb56ef79617b6e8fa1c561f80bd1fafe839b585ed67fa668e7f69e35ebef83599e9e864e2fffe7c45ebef325c92aef4e8d6
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the API documentation.
+
+Package: libmodbuspp
+Architecture: amd64
+Version: 1.1.40
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1656
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.6)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp_1.1.40_amd64.deb
+Size: 184620
+MD5sum: a590c2ba7e36a689c8f06fae7dc728f5
+SHA1: 96223b26483d0a67438831dd12d16b1b51309858
+SHA256: 3b1e7ec47b073fc4aba8f7821d3e11ff7e576ec713d9e25b2191ee4fd53f7e61
+SHA512: 49452cada8dca25d1aa4059d5802e610385ae7ab8eb199307ca0839944fb59a2a9719d7cb2bd86a761a3dee8c84023aeae7b79a5f324fe99b8dd488545d37e9b
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: amd64
+Version: 1.1.8
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1440
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp_1.1.8_amd64.deb
+Size: 164446
+MD5sum: d43b1d6a262011ced551bc930e85b369
+SHA1: 1567d309bcfcc0d3e67ccc6be093d8330a3134cc
+SHA256: 9005490dce3763335e4317b9a90af3f7413106413e6e94a95c3bd992494a53b5
+SHA512: 3e9f2881d5f084288e1040eca51ada684746e4248797b2a7e98e73b6fd8e7fc746a4fb5937ebf3bee061ef9759301cfab8b7e56b9d7fea98e1e8b20e6aa6e608
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: amd64
+Version: 1.1.9
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 1427
+Depends: libstdc++6,libmodbusepsi5 (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/libmodbuspp_1.1.9_amd64.deb
+Size: 164102
+MD5sum: e2401ada54a98871bda7d9d57f4e1ecb
+SHA1: fae60f4bc184463f1a9676ff2b8e1de6db03f9b9
+SHA256: c27cd876e28b7929594d1ee2903a2e0ee903c0aee276b594db455dd7bf1d3432
+SHA512: e8b7de29d4d6a4247512647f16e6503f270c430a46b3371652afd61afafc5adf1de90a833e2386398974a7686974aa454e22752b931893766a1a76aead42be44
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+  A C++ wrapper for the libmodbus library, to send/receive data with a device which
+  respects the Modbus protocol. This library can use a serial port or an
+  Ethernet connection.
+  This package provides the shared libriairie itself.
+
+Package: mbpoll
+Architecture: amd64
+Version: 1.4.12
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 46
+Depends: libmodbus5  (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/mbpoll_1.4.12_amd64.deb
+Size: 16072
+MD5sum: 508be88beb8823e016449e5208d91f65
+SHA1: 94de326770bfbf292f019bf6640d36c4318c6b84
+SHA256: a656e6437669f0fbf48c5bd972cea69f9cecc7f52a96c279fccdd5d589efd163
+SHA512: 82801d4b8b77a63600d55aacf7c64641bf0c4d66d684e2878168aca84a105ee29595b9fdce97bfc263c5ad0ea6a02c4f0e45f96deabcf758c163b5ba0db8db0d
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+
+Package: mbpoll
+Architecture: amd64
+Version: 1.5.2
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <pascal.jean@piduino.org>
+Installed-Size: 50
+Depends: libmodbus5  (>= 3.1.4)
+Filename: pool/bookworm/piduino/amd64/mbpoll_1.5.2_amd64.deb
+Size: 16780
+MD5sum: a5c637993f2bbbdc2557825998fa3e67
+SHA1: 35f2685aafe3b3b90452a89d03a83343352251ec
+SHA256: e41ca788d52ff672ad0a29357f95d4e342df68f69016289badf60366539595b4
+SHA512: 028e85cb16d82f230a07cd39961629b563df808903754ba691b5a30972cc0d795b16649334b4106680db5f141a66004cc48dbd90f9a8079ff0fd34bce2f1ee5b
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+
+Package: piduino-archive-keyring
+Architecture: all
+Version: 2026.12.27
+Priority: optional
+Section: misc
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Filename: pool/bookworm/piduino/amd64/piduino-archive-keyring_2026.12.27_all.deb
+Size: 4396
+MD5sum: cd43921b22be126b7ea964ea540f6161
+SHA1: ce9186ff35dc26e056a7ef4a551da629c351e86d
+SHA256: ca1e1c593a0b3b910ee13bfd29ef730f2b62e6c8e3e905532ebba354d4a42bf0
+SHA512: 81ea6efaa664b15254d80e9e6a1b4583fe399ef586eeecbc8987449906f9339e53cf80deb7fe2bd53333cbef177f2d0e27cf3528b30961fa932dde465d6efd28
+Homepage: https://github.com/epsilonrt/apt-repo
+Description: signing keys of the Piduino APT repository
+ Keeps the keys that sign http://apt.piduino.org up to date through apt upgrade.
+
+Package: ssniffer
+Architecture: amd64
+Version: 1.41
+Multi-Arch: foreign
+Priority: optional
+Section: comm
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 29
+Filename: pool/bookworm/piduino/amd64/ssniffer_1.41_amd64.deb
+Size: 7724
+MD5sum: 6ec4ced2a342377c4f91c6986b66da44
+SHA1: 9fbf620284ee31ca2465bc833d8a819e673a4b1d
+SHA256: b2e379fa9bd7c8015f35ae5d315212641a51a579f6b4f9e1d660f6e475bb0e12
+SHA512: 17be847301db4b39a2d842c3e3767e864277c1d51972bf802f22f8c01a9e708206fc4a1812dd7be51aa69d20f1fd2d6101f9d32fc593802bca65b2ebd9bc801d
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: Simple serial sniffer
+  This is a simple serial sniffer program supporting handshake lines
+  (using tty0tty module) with two working modes.
+  In normal mode the data is displayed on the console as in the figure below.
+  In ysplitter mode a third virtual port is connected and has access to
+  the data sent by the device port and by the control application.
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.3-0
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 46
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/amd64/tty0tty-dkms_1.3-0_all.deb
+Size: 8148
+MD5sum: 67fb7b1b1c9ac6d5a5d31da91961a2c3
+SHA1: eecaf205e690324c775d6b33775ad19601fe1202
+SHA256: 52f2be8430ec8d257757339655378a3feeb72983ed0622ed429c098869b8624b
+SHA512: 7bfdc5c1ebd8c716bfe433d9598fade7f3cf29d402ac51eda067cb5e63a085f7a771c7bee237c29a17ef24828be7c510715dfa2b91d3acfa66c7d30844519ea2
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.4-0
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 47
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/amd64/tty0tty-dkms_1.4-0_all.deb
+Size: 8792
+MD5sum: a58f702859f3dab996bd8442c334fdec
+SHA1: 83d560a491d36f7170944a1990d66fffbee8f455
+SHA256: 067cdd9b4dfb15ea3807dc34309766b667815823d814616d06fb35ca670d3c89
+SHA512: c21a40f3dd2ddafa8ca773dae893a255ff3ac934e55f4c14ecbbe909f1d905a9fa285f4f2a3eabc4c92768b58b4f4bf88ba2d3b594c7101f2b3c42a4aa635df7
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+
+Package: tty0tty-dkms
+Architecture: all
+Version: 1.41
+Priority: optional
+Section: kernel
+Source: tty0tty
+Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Installed-Size: 46
+Depends: dkms (>= 2.1.0.0)
+Filename: pool/bookworm/piduino/amd64/tty0tty-dkms_1.41_all.deb
+Size: 9576
+MD5sum: 8939f006532749a4b272869010c24121
+SHA1: 3d37ff1a19d3a2c415bc57c9ef7bd6bf2f514d1a
+SHA256: 23d44f21e412b33e4f1ebe85fa88b1d0207cd7e93f4a40dfc426492ff0185a6e
+SHA512: c86f56c326698b43a040ea5d4ff99bd08cfc3b136ad0de73f8ff51dfafd5340e23a269eddf24a524d1729c36bbd0ff139fad524b4e696f39e53536bcfe07b9d9
+Homepage: https://github.com/lcgamboa/tty0tty
+Description: DKMS source for the tty0tty null modem emulator module
+

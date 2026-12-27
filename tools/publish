@@ -1,0 +1,14 @@
+#!/bin/bash
+# Rebuild indexes, check everything, then commit and push after confirmation.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+tools/update-index
+tools/check-repo
+git add -A
+if git diff --cached --quiet; then echo "Nothing to commit."; else
+  git --no-pager diff --cached --stat
+  read -rp "Commit and push these changes? [y/N] " answer
+  [ "$answer" = y ] || { git reset -q; echo "Cancelled, nothing was pushed."; exit 1; }
+  git commit -qm "${1:-Update packages}"
+fi
+git push
