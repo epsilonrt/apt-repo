@@ -414,6 +414,38 @@ SHA512: 028e85cb16d82f230a07cd39961629b563df808903754ba691b5a30972cc0d795b166493
 Homepage: https://github.com/epsilonrt/mbpoll
 Description: mbpoll - ModBus Master Simulator
 
+Package: mbpoll
+Architecture: amd64
+Version: 1.5.5
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 73
+Depends: libmodbus5 (>= 3.1.7)
+Recommends: piduino-archive-keyring
+Filename: pool/bookworm/piduino/amd64/mbpoll_1.5.5_amd64.deb
+Size: 20758
+MD5sum: 77ca7325360bd4ff98984757fabcd3f6
+SHA1: 2755c7abaa14fa287d410b32e12596069827e60e
+SHA256: 2dbb9668572e1862d23a417658bb18dc690db42ee7119d9f141d1647faed203a
+SHA512: 2a3f545e827072399c825a47b609a4ed7d070b00ff743546af039858de892b96f158dd2640be9c193402496c6bd751b6019e9e1b90511b3753093a8bc470f33e
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+ mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
+ It uses libmodbus (http://libmodbus.org/).  
+ Although the syntax of these options is very close modpoll proconX program,
+ it is a completely independent project.
+ .
+ mbpoll can:
+ .
+ - read discrete inputs
+ - read and write binary outputs (*coil*)
+ - read input registers
+ - read and write output registers (*holding register*)
+ .
+ The reading and writing registers may be in decimal, hexadecimal or 
+ floating single precision.
+
 Package: piduino-archive-keyring
 Architecture: all
 Version: 2026.12.27
