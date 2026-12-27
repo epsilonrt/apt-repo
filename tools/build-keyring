@@ -13,7 +13,7 @@ cat > "$TMP/pkg/DEBIAN/control" <<END
 Package: $NAME
 Version: $VERSION
 Architecture: all
-Maintainer: Pascal Jean <pascal.jean@piduino.org>
+Maintainer: Pascal Jean <epsilonrt@epsilonrt.fr>
 Section: misc
 Priority: optional
 Homepage: https://github.com/epsilonrt/apt-repo
