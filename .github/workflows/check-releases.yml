@@ -1,0 +1,80 @@
+name: Check for new releases
+
+# Look for new releases of the projects of conf/sources and start their import.
+# The schedule does nothing until the repository variable AUTO_PUBLISH is "true".
+on:
+  schedule:
+    - cron: '23 * * * *'
+    - cron: '41 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Start dry runs, which publish nothing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-releases
+
+jobs:
+  releases:
+    if: github.event_name == 'workflow_dispatch' || (vars.AUTO_PUBLISH == 'true' && github.event.schedule == '23 * * * *')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # GitHub disables the schedules of a public repository after 60 days without a commit
+      - name: Keep the schedule enabled
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GH_REPO/actions/workflows/check-releases.yml/enable"
+
+      # One import at a time: the next one starts once this one is approved or rejected.
+      # A release already tried is not tried again: run the import by hand for that.
+      - name: Start the import of a new release
+        shell: bash
+        run: |
+          tools/new-releases > new.txt
+          runs=$(gh run list --workflow import.yml --limit 200 --json displayTitle,status)
+          if jq -e 'any(.[]; .status != "completed")' <<<"$runs" >/dev/null; then
+            echo "An import is already running or waiting for approval"; exit 0
+          fi
+          while read -r project tag; do
+            title="$project $tag"
+            if [ "$DRY_RUN" = true ]; then title="$title (dry run)"; fi
+            if jq -e --arg t "$title" 'any(.[]; .displayTitle == $t)' <<<"$runs" >/dev/null; then
+              echo "$title: already tried"; continue
+            fi
+            gh workflow run import.yml --ref main -f project="$project" -f tag="$tag" -f dry_run="$DRY_RUN"
+            echo "$title: import started"; break
+          done < new.txt
+
+  # A failure sends a mail, every Monday
+  subkey:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '41 6 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check that the signing subkey is valid for 90 more days
+        shell: bash
+        run: |
+          subkey=$(grep -vE '^(#|$)' conf/signing-keys | tail -1)
+          expires=$(gpg --show-keys --with-colons --with-subkey-fingerprint piduino-key.asc |
+            awk -F: -v k="$subkey" '$1 == "sub" {e = $7} $1 == "fpr" && $10 == k {print e}')
+          echo "$subkey expires on $(date -ud "@$expires" +%F)"
+          if [ "$expires" -lt "$(date -ud '90 days' +%s)" ]; then
+            echo "::error::The signing subkey expires soon: renew it"; exit 1
+          fi

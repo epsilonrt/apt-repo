@@ -19,6 +19,8 @@ Installation instructions are in [index.html](index.html).
 | `tools/test-install` | Simulates installation against the real Debian indexes |
 | `tools/build-keyring` | Builds the `piduino-archive-keyring` package |
 | `tools/setup-signing-subkey` | Creates the signing subkey, run once by the maintainer |
+| `tools/new-releases` | Lists the releases that are not in the repository yet |
+| `tools/export-signing-subkey` | Gives GitHub a copy of the signing subkey |
 
 ## Two names, one repository
 
@@ -60,6 +62,26 @@ For a package that does not come from a release:
     cp mypackage_1.0_arm64.deb pool/bookworm/piduino/arm64/
     tools/test-install
     tools/publish "Add mypackage 1.0"
+
+### From GitHub
+
+Two workflows can do the same work, without the maintainer's machine. They are not active
+yet: they will be at the end of March 2027, once users have received the signing subkey.
+
+- `Check for new releases` looks every hour for a new release and starts its import. Its
+  schedule does nothing until the repository variable `AUTO_PUBLISH` is `true`.
+- `Import a release` imports the packages and tests their installation, then waits for the
+  approval of the maintainer before it signs, checks and publishes. Run by hand, it makes a
+  dry run by default: a throwaway key signs, and nothing is published.
+
+A rejected or failed import is not started again: run `Import a release` by hand for that.
+
+To activate them: run `tools/export-signing-subkey`, which gives GitHub a copy of the subkey
+only, enable the workflow `Check for new releases` if GitHub has disabled it, then set
+`AUTO_PUBLISH` to `true`. To go back: set it to `false`, delete the secret
+`APT_SIGNING_KEY`, then run `tools/update-index --force` and `tools/publish`.
+
+## Keys
 
 The primary key stays on the maintainer's machine. No private key must ever be committed.
 Its fingerprint is `2D0F 19AC B9CC 216E F068  5F9F C6CC 397F 9C94 47B7`.

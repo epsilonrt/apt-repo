@@ -21,7 +21,8 @@ deb [trusted=yes] copy:$d/repo ./
 END
   local opts=(-o "Dir::Etc=$d/etc" -o Dir::Etc::sourceparts=/dev/null -o "Dir::State=$d/state"
     -o "Dir::State::status=$d/status" -o "Dir::Cache=$d/cache" -o "APT::Architecture=$arch"
-    -o "APT::Architectures=$arch" -o Acquire::Languages=none -o APT::Install-Recommends=false)
+    -o "APT::Architectures=$arch" -o Acquire::Languages=none -o APT::Install-Recommends=false
+    -o APT::Sandbox::User=root)   # as root, the _apt user cannot read our files
   if ! out=$(apt-get "${opts[@]}" update 2>&1) || grep -qE '^(E|W):' <<<"$out"; then
     echo "$suite/$arch: cannot update"; echo "$out" | grep -E '^(E|W):' || true; return 1
   fi

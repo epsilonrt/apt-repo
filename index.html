@@ -22,6 +22,16 @@ sudo apt update</pre>
 <p>Check the key fingerprint:</p>
 <pre>gpg --show-keys /usr/share/keyrings/piduino-archive-keyring.gpg
 2D0F 19AC B9CC 216E F068  5F9F C6CC 397F 9C94 47B7</pre>
+<h2>Key change at the end of March 2027</h2>
+<p>From then on, the repository will be signed only with a new subkey of the same key.
+Machines set up before 27 December 2026 must receive it first, otherwise
+<code>apt update</code> will report an error:</p>
+<pre>sudo apt update
+sudo apt install piduino-archive-keyring</pre>
+<p>There is nothing else to do, and nothing at all if this package is already installed.
+If <code>/etc/apt/sources.list.d/piduino.list</code> has no
+<code>signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg</code>, run the installation
+commands above again instead.</p>
 <h2>Supported releases</h2>
 <ul>
 <li>Debian 13 trixie: amd64, arm64</li>

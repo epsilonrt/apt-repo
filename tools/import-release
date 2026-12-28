@@ -19,6 +19,9 @@ def fail(message):
 
 def get(url):
     request = urllib.request.Request(url, headers={'User-Agent': 'apt-repo-import'})
+    # The shared machines of GitHub Actions soon reach the limit of anonymous API calls
+    if url.startswith(f'{API}/') and os.environ.get('GITHUB_TOKEN'):
+        request.add_unredirected_header('Authorization', f"Bearer {os.environ['GITHUB_TOKEN']}")
     try:
         with urllib.request.urlopen(request, timeout=60) as r:
             data = r.read(MAX_SIZE + 1)

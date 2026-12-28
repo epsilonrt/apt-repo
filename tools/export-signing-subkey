@@ -1,0 +1,44 @@
+#!/bin/bash
+# Run on the maintainer's machine: give GitHub a copy of the signing subkey, and only it.
+# The primary key and the passphrase never leave this machine.
+# export-signing-subkey [--check]   (--check: do everything but send the copy)
+set -euo pipefail
+cd "$(dirname "$0")/.."
+REPOSITORY=epsilonrt/apt-repo ENVIRONMENT=apt-signing SECRET=APT_SIGNING_KEY
+case "${1:-}" in ''|--check) ;; *) echo "usage: $0 [--check]" >&2; exit 2 ;; esac
+fail() { echo "error: $*" >&2; exit 1; }
+mapfile -t keys < <(grep -vE '^(#|$)' conf/signing-keys)
+[ ${#keys[@]} = 2 ] || fail "conf/signing-keys must hold the primary key, then the subkey"
+primary=${keys[0]} subkey=${keys[1]}
+
+# In memory only: this copy ends up without a passphrase
+tmp=$(mktemp -d -p /dev/shm)
+trap 'gpgconf --homedir "$tmp" --kill all; rm -rf "$tmp"' EXIT
+chmod 700 "$tmp"
+copy() { gpg --homedir "$tmp" --batch --quiet --no-tty "$@"; }
+
+read -rsp "Passphrase of the signing key: " passphrase; echo
+gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 3 --export-secret-subkeys "$subkey!" \
+  3<<<"$passphrase" > "$tmp/protected" || fail "cannot export the subkey: wrong passphrase?"
+copy --import "$tmp/protected"
+# Old passphrase, then an empty one. gpg complains about the primary key, which is not in
+# the copy: the result is checked below instead.
+gpg --homedir "$tmp" --quiet --no-tty --pinentry-mode loopback --command-fd 0 --status-file /dev/null \
+  --passwd "$primary" <<<"$passphrase"$'\n\n' 2>/dev/null || fail "cannot remove the passphrase of the copy"
+unset passphrase
+copy --armor --export-secret-subkeys "$subkey!" > "$tmp/key.asc"
+
+# Check the exported file itself, in an empty home
+mkdir -m 700 "$tmp/check"
+trap 'gpgconf --homedir "$tmp/check" --kill all; gpgconf --homedir "$tmp" --kill all; rm -rf "$tmp"' EXIT
+gpg --homedir "$tmp/check" --batch --quiet --import "$tmp/key.asc"
+list=$(gpg --homedir "$tmp/check" --list-secret-keys --with-colons --with-subkey-fingerprint)
+[ "$(awk -F: '$1 == "sec" {print $15}' <<<"$list")" = '#' ] || fail "the primary key is in the copy: nothing was sent"
+[ "$(awk -F: '$1 == "ssb" {n = 1; next} n && $1 == "fpr" {print $10; n = 0}' <<<"$list")" = "$subkey" ] ||
+  fail "the copy does not hold the subkey alone: nothing was sent"
+echo test | gpg --homedir "$tmp/check" --batch --quiet --pinentry-mode error --local-user "$subkey!" --sign >/dev/null ||
+  fail "the copy cannot sign without a passphrase: nothing was sent"
+echo "The copy holds the subkey $subkey alone."
+if [ "${1:-}" = --check ]; then echo "Check only: nothing was sent."; exit 0; fi
+gh secret set "$SECRET" --repo "$REPOSITORY" --env "$ENVIRONMENT" < "$tmp/key.asc"
+echo "Sent to the environment $ENVIRONMENT of $REPOSITORY."

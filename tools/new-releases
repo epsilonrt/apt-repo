@@ -1,0 +1,23 @@
+#!/bin/bash
+# List the releases of the projects of conf/sources that are not in the pool yet,
+# one "project tag" per line. Needs gh. A release without all its packages is
+# ignored for two hours: its workflow may still be uploading them.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+while read -r project repository pool archs packages; do
+  release=$(gh api "repos/$repository/releases/latest")
+  tag=$(jq -r .tag_name <<<"$release")
+  missing=0 incomplete=0
+  for package in ${packages//,/ }; do
+    for arch in ${archs//,/ }; do
+      deb="${package}_${tag#v}_$arch.deb"
+      [ -e "pool/$pool/piduino/$arch/$deb" ] || missing=1
+      jq -e --arg n "$deb" 'any(.assets[]; .name == $n and .state == "uploaded")' <<<"$release" >/dev/null || incomplete=1
+    done
+  done
+  [ $missing = 1 ] || { echo "$project $tag: already published" >&2; continue; }
+  if [ $incomplete = 1 ] && jq -e 'now - (.published_at | fromdate) < 7200' <<<"$release" >/dev/null; then
+    echo "$project $tag: packages still missing, checked again later" >&2; continue
+  fi
+  echo "$project $tag"
+done < <(grep -vE '^(#|$)' conf/sources)
