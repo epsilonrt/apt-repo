@@ -7,3 +7,6 @@ libpiduino-dev
 libpiduino-doc
 piduino-utils
 mbpoll
+libmodbuspp
+libmodbuspp-dev
+libmodbuspp-doc
