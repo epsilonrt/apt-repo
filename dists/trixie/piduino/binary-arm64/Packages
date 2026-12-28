@@ -385,29 +385,6 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
 
 Package: libpiduino-dev
 Architecture: arm64
-Version: 0.8.1
-Priority: optional
-Section: libdevel
-Maintainer: Pascal JEAN <epsilonrt@gmail.com>
-Installed-Size: 1067
-Depends: libpiduino (= 0.8.1),pkg-config,git-core,libcppdb-dev,libudev-dev
-Filename: pool/bookworm/piduino/arm64/libpiduino-dev_0.8.1_arm64.deb
-Size: 140838
-MD5sum: 6b11cb59a132050bc42491717b545bb0
-SHA1: 5a5a2f4a702cb95b571aa0e879d9d45e0faf1e35
-SHA256: 5801277605e848fecfe95c5e7cde79e29f0a7af77191d9ed1f8b1943a814a1a0
-SHA512: 33816dea08b087d06a01e93f418927eb0882b76a31ece71c1062d696a48af369d6d74b9a4560e8f77fb3a91657fbb28788dad0f5c7b3a029171dc2ce8d5563e5
-Homepage: https://github.com/epsilonrt/piduino
-Description: libpiduino - C++ library for Pi boards with Arduino API (development files)
-   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
-   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
-   The description of Pi cards uses a stored 'Object' model in a database that 
-   allows to add new models of boards easily.
-   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
- This package provides the development files.
-
-Package: libpiduino-dev
-Architecture: arm64
 Version: 0.8.2
 Priority: optional
 Section: libdevel
@@ -452,28 +429,28 @@ Description: libpiduino - C++ library for Pi boards with Arduino API (developmen
    Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
  This package provides the development files.
 
-Package: libpiduino-doc
+Package: libpiduino-dev
 Architecture: arm64
-Version: 0.8.1
+Version: 0.8.4
 Priority: optional
 Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@gmail.com>
-Installed-Size: 14356
-Depends: libpiduino-dev (= 0.8.1)
-Filename: pool/bookworm/piduino/arm64/libpiduino-doc_0.8.1_arm64.deb
-Size: 2021434
-MD5sum: 618f376702a0b61c69106c9808f0a955
-SHA1: cdf27782201814cad1fe6a679ed0516a7ec7cfd5
-SHA256: ca34d40a29e6300f0a509b13cbc7e92bfd7f1536863eb83742f4d5eaaee75076
-SHA512: 3191f5715bced4fa56769f432f608155f3f1e586f6143188708a9248d260513ada7b753b2c397fb37785d3ffd07a5cd46e83d23f1f84a408165d175fe9b07d47
+Installed-Size: 1067
+Depends: libpiduino (= 0.8.4),pkg-config,git-core,libcppdb-dev,libudev-dev
+Filename: pool/bookworm/piduino/arm64/libpiduino-dev_0.8.4_arm64.deb
+Size: 140846
+MD5sum: f60e5205847923c019d09f509d92ab41
+SHA1: 1d2f5acf2763fde0962b2b3b4a7a5e9522e114a5
+SHA256: a25dc9a1285c07a382363e680abc63c391f6bdbd2516e095a46236a02f639b9f
+SHA512: fe9ee5762cd0ca1ae38ab5e68142ace762093fcb76f6c8832ec71d85d01271ca03566a16de35b381b108a8d7278b61cfa643ad40e10900eb76907fa4ed469b6e
 Homepage: https://github.com/epsilonrt/piduino
-Description: libpiduino - C++ library for Pi boards with Arduino API (documentation)
+Description: libpiduino - C++ library for Pi boards with Arduino API (development files)
    PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
    I2C, SPI, UART ... with an API as close as possible to the Arduino language.
    The description of Pi cards uses a stored 'Object' model in a database that 
    allows to add new models of boards easily.
    Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
- This package provides the API documentation.
+ This package provides the development files.
 
 Package: libpiduino-doc
 Architecture: arm64
@@ -521,28 +498,28 @@ Description: libpiduino - C++ library for Pi boards with Arduino API (documentat
    Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
  This package provides the API documentation.
 
-Package: libpiduino
+Package: libpiduino-doc
 Architecture: arm64
-Version: 0.8.1
+Version: 0.8.4
 Priority: optional
-Section: libs
+Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@gmail.com>
-Installed-Size: 3461
-Depends: libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1
-Filename: pool/bookworm/piduino/arm64/libpiduino_0.8.1_arm64.deb
-Size: 391092
-MD5sum: d3af0d5a42a4d3cf66ed4dc1e195ce15
-SHA1: f42d9a28709c528c90cf695317ea82344d7fecdb
-SHA256: ce7345af8afc2d0b4daf73bc440a4aa428b8908c707f3776834e438567dab2dc
-SHA512: cac8e926e8eef115dfbdd441a9de551b600bd1e1a7fb2b4a2e675c97fdfa694b68d8ce9ce2b15666d7afece0c7f89fd0d3399ddcf169dcd5436f98fa79dbf646
+Installed-Size: 14356
+Depends: libpiduino-dev (= 0.8.4)
+Filename: pool/bookworm/piduino/arm64/libpiduino-doc_0.8.4_arm64.deb
+Size: 2021486
+MD5sum: e9686a94909f9fea8356992263777b91
+SHA1: b4b57b9fa5a664cab4f01c953ff0ff7eab83d778
+SHA256: 0a4df969d16b499c17c11aa26507c587700a3aaa29c8a68c6583c280e3ae3f66
+SHA512: b8c21fe65a9394e28dd29ef378772a045e09a048bfd7dfa64aa2e995b29aa907e2c2271ec128a71c23950058a3d11c45177ca28a60d959f42e6a6f62b39462c0
 Homepage: https://github.com/epsilonrt/piduino
-Description: libpiduino - C++ library for Pi boards with Arduino API (library)
+Description: libpiduino - C++ library for Pi boards with Arduino API (documentation)
    PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
    I2C, SPI, UART ... with an API as close as possible to the Arduino language.
    The description of Pi cards uses a stored 'Object' model in a database that 
    allows to add new models of boards easily.
    Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
- This package provides the shared libriairie itself.
+ This package provides the API documentation.
 
 Package: libpiduino
 Architecture: arm64
@@ -582,6 +559,30 @@ MD5sum: a4907505d2b80b20be43d23675cd8aef
 SHA1: 9050e23f966ed934fc5bf50f402337a7611169cb
 SHA256: 8a367905b75bc46b8cad70623c63bff620f3a89918e0f553907435374f6180aa
 SHA512: 15e8dedd129c854520ea15f569f49247be60e919eef71eae299ed09a2a98d610bce46f9de90eae093babc561b6796f3d453df9c7703ec411567883215d226e60
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (library)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the shared libriairie itself.
+
+Package: libpiduino
+Architecture: arm64
+Version: 0.8.4
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 3462
+Depends: libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1
+Recommends: piduino-archive-keyring
+Filename: pool/bookworm/piduino/arm64/libpiduino_0.8.4_arm64.deb
+Size: 391408
+MD5sum: ce2df994547e10d0262f4641ffa61ad6
+SHA1: 52dff24fa8b8af23c50df2fde5f8827c16a82955
+SHA256: edda096dc5b9865e8d860895f0e9a0fc36c59271d6400e844ff68298b7a9fbf3
+SHA512: 1aee4ae27f35c3771bba42a9c13b617cfe8cc3fcbccdceeb93e65dd18a7f0f0f9f9652c95921000e27c647aca469032fec5bd9756bdb994aeed94400b780d7a6
 Homepage: https://github.com/epsilonrt/piduino
 Description: libpiduino - C++ library for Pi boards with Arduino API (library)
    PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
@@ -790,29 +791,6 @@ Description: signing keys of the Piduino APT repository
 
 Package: piduino-utils
 Architecture: arm64
-Version: 0.8.1
-Priority: optional
-Section: utils
-Maintainer: Pascal JEAN <epsilonrt@gmail.com>
-Installed-Size: 248
-Depends: libpiduino (= 0.8.1)
-Filename: pool/bookworm/piduino/arm64/piduino-utils_0.8.1_arm64.deb
-Size: 61474
-MD5sum: a639f481c511057f46198f1dbd349835
-SHA1: 952c5de8f26855e2f94c4b07d628a7efd648301e
-SHA256: a2ec98d956ff825c506c61fbdb4ab79c1a7b432fc93adfe4a40d754458e6c156
-SHA512: 9dd8aa8ab78ad32b76b584014c318f2fab6692f885261ed29093111a81a7489575f75cc99da1743175b97d11f8a4b93781731d28665b69d2262f2de4a802f4d0
-Homepage: https://github.com/epsilonrt/piduino
-Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
-   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
-   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
-   The description of Pi cards uses a stored 'Object' model in a database that 
-   allows to add new models of boards easily.
-   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
- This package provides the command-line utilities.
-
-Package: piduino-utils
-Architecture: arm64
 Version: 0.8.2
 Priority: optional
 Section: utils
@@ -848,6 +826,29 @@ MD5sum: 91e8b8791775d7a55dc5e9c06b1d54e7
 SHA1: 0e78bd62d78f59cb7da0390437c0dbb77bd36569
 SHA256: f5ef8508aff4a480d0d839fdda59522c242d2eaffb2c0c62aed34b65ab2ba3bb
 SHA512: be78aee96af24e4c4017d6b230adb167afdc721797056f1dd62c9d6e6a36715ed8f359bc34663087a353c65dc1b61a9eefcc53ee7131c464cbd8dd388f780f50
+Homepage: https://github.com/epsilonrt/piduino
+Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
+   PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+   I2C, SPI, UART ... with an API as close as possible to the Arduino language.
+   The description of Pi cards uses a stored 'Object' model in a database that 
+   allows to add new models of boards easily.
+   Supported SoC models are AllWinner H-Series and Broadcom BCM2708 through 2710.
+ This package provides the command-line utilities.
+
+Package: piduino-utils
+Architecture: arm64
+Version: 0.8.4
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@gmail.com>
+Installed-Size: 248
+Depends: libpiduino (= 0.8.4)
+Filename: pool/bookworm/piduino/arm64/piduino-utils_0.8.4_arm64.deb
+Size: 61474
+MD5sum: 738657825f8cd0053c0929a85d3d8969
+SHA1: 02d378109a3fc5524c202ebb6c99fb5f886c3cd2
+SHA256: 692513aa04842c3fd93966f47d0cc7e310fb51e272944379d6ee5543fd352302
+SHA512: 7b28c00fc4d18a2318a71d31358973c74bb0673a0fe882871c7e9f30033fd50fb09a42ad5c729f96eb5d876089521ac226f810340c6c8dee19278cfcaf3d577f
 Homepage: https://github.com/epsilonrt/piduino
 Description: libpiduino - C++ library for Pi boards with Arduino API (utilities)
    PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
