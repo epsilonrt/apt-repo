@@ -36,14 +36,14 @@ Packages are built on the old one, and both suites share the `bookworm` pool.
 When a new Debian release comes out, the current one becomes the old one: build the
 packages on it, then update `conf/suites`.
 
-The armhf packages currently need ARMv7 (Raspberry Pi 2, Zero 2 W or later). Packages
-rebuilt on Raspbian also run on ARMv6 (Raspberry Pi 1, Zero): list them in `conf/armv6`
-so that `tools/check-repo` refuses an ARMv7 build.
+The armhf packages built on Raspbian also run on ARMv6 (Raspberry Pi 1, Zero). They are
+listed in `conf/armv6`, so that `tools/check-repo` refuses an ARMv7 build. The other armhf
+packages need ARMv7 (Raspberry Pi 2, Zero 2 W or later).
 
 `raspbian/` holds the recipe of the image that builds them: `build-rootfs` makes it,
 `check-toolchain` and `build-deb` run in it. The workflow `Raspbian build image`, run by
 hand, publishes it as `ghcr.io/epsilonrt/raspbian-build`; projects refer to it by digest.
-`libmodbus5` and `libmodbus-dev` are built this way.
+libmodbus, piduino and mbpoll are built this way.
 
 ## Publish a release
 

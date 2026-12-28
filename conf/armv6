@@ -2,3 +2,8 @@
 # one name per line. Add a package here once it is built on Raspbian.
 libmodbus5
 libmodbus-dev
+libpiduino
+libpiduino-dev
+libpiduino-doc
+piduino-utils
+mbpoll
