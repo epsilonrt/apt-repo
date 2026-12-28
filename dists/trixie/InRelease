@@ -3,54 +3,54 @@ Hash: SHA512
 
 Architectures: amd64 arm64
 Components: piduino
-Date: Mon, 28 Dec 2026 21:01:03 +0000
+Date: Mon, 28 Dec 2026 22:00:14 +0000
 Label: apt.piduino.org
 Origin: Piduino repository
 Suite: trixie
 MD5Sum:
- 8605471d15bfb72c13bebece1bf50541            23312 piduino/binary-amd64/Packages
- ede3a2c4ea93439f6b6cd852779afde2             6376 piduino/binary-amd64/Packages.bz2
- 06c8685928e645165243633044281f9e             6506 piduino/binary-amd64/Packages.gz
- 65980245ac8ad94d50f58e1ffbc26e49            44303 piduino/binary-arm64/Packages
- f91350fc5276fe09bdb39e5a54d7fc77            10709 piduino/binary-arm64/Packages.bz2
- 20970203e5ddd1be158cef610d6c1bc3            11328 piduino/binary-arm64/Packages.gz
+ 476c6c5d927eb5ca1ee4fb7a244ecaae            23312 piduino/binary-amd64/Packages
+ cb77ce5bda42142417f50722efd178ab             6377 piduino/binary-amd64/Packages.bz2
+ 85381a4ddeff19592d312f58125933f2             6510 piduino/binary-amd64/Packages.gz
+ 90248ae11dd41d9fe71b8cac9021d6a0            44303 piduino/binary-arm64/Packages
+ c72ef6724fa5d4c38278f9fe9d5afebc            10683 piduino/binary-arm64/Packages.bz2
+ 8e7b6f31773dd8c67e8c719c73f834b0            11331 piduino/binary-arm64/Packages.gz
 SHA1:
- 9e695a9da4b12bbf76ff07b4a9b66cdd18a39506            23312 piduino/binary-amd64/Packages
- a73de29d7a2f72ff974bd09ff8068240807d98e3             6376 piduino/binary-amd64/Packages.bz2
- 1b1e66d062590cf4ac33dee0822b5a4ee9b9a92a             6506 piduino/binary-amd64/Packages.gz
- ee9f491cfeb75f43073c5d13984f80e56e28b35c            44303 piduino/binary-arm64/Packages
- 313dbd4422a0fa6050f61b0b7b648c13e93d07d3            10709 piduino/binary-arm64/Packages.bz2
- fe9bb292cfb68669c3e77ab57385e2141a4964f5            11328 piduino/binary-arm64/Packages.gz
+ 5456eb88f5d957c0a3e60b890ddadf2a33b30996            23312 piduino/binary-amd64/Packages
+ 5389e6151aa432f72d3ae29dadb37589cde0d10a             6377 piduino/binary-amd64/Packages.bz2
+ 797c3d20b6318c5af7eb8d41f104d6057cdbebb2             6510 piduino/binary-amd64/Packages.gz
+ 78e857ea378a3dd457a4ea153a32222be124123b            44303 piduino/binary-arm64/Packages
+ b78f41cea897db088f89a582d12fd2de8970f786            10683 piduino/binary-arm64/Packages.bz2
+ e2e78c521a9c21fd949808697429c3f69a8d9755            11331 piduino/binary-arm64/Packages.gz
 SHA256:
- b63f06809ccb1ba55f427e543ad30d2b200bbf646388f9afae769b3f5032d4d8            23312 piduino/binary-amd64/Packages
- b0d8b76e18645815dfc02e6522b9c4832b9b9b9335116780e8dd5afc1dd205d0             6376 piduino/binary-amd64/Packages.bz2
- 4ba120f2650ee6987b76dad9de5aab37099bc701f83958834fd276c70662c407             6506 piduino/binary-amd64/Packages.gz
- 21032d8b829a8f671b584ccc37940a6b14af9a129323de3f04274ab651ae72c5            44303 piduino/binary-arm64/Packages
- 8f253b575362762270beaf0d0f30ee5cf5356d75a815a4deea3dad197821cb28            10709 piduino/binary-arm64/Packages.bz2
- 197f3d23930a6aece342f8b57454584af3a8838f31abbe0740b2dd82f3760d8d            11328 piduino/binary-arm64/Packages.gz
+ 106bb907b6dcd4d4944a8b01ebc961b9aa328cd134c421efae0f74168f3f95e4            23312 piduino/binary-amd64/Packages
+ 281e57925eaec97223c85cf4fd54f615b4e4287480d2cdcc01b991b4388803d8             6377 piduino/binary-amd64/Packages.bz2
+ 150ab333b635164dd419ee1cf615de28fdcd7d7cb5ca60e7d614b9541d6eb25f             6510 piduino/binary-amd64/Packages.gz
+ 5a2709c1a94f656dfb286a004a395189b18a77ad6b156dff7de9cfe0e34e67a8            44303 piduino/binary-arm64/Packages
+ 5a93aecf3401581201020eda5305efce61e49dc773e052c9d8eeff9d41bdeb57            10683 piduino/binary-arm64/Packages.bz2
+ aa2644556e8afe1953585774b141436bbb2dabfbe6028c041d2e75e9f23d6468            11331 piduino/binary-arm64/Packages.gz
 SHA512:
- 235039da532d048e6b7baad49ae90065cc530810b101958ff3ea16d0fca5204d34896d38f3a9d244e83f59b46bea63281971ae18dabb2caa895accb59049df4f            23312 piduino/binary-amd64/Packages
- 9c9f4aa2ecb2d106993f4ee0c9fc5333c6d5a550a3f25dcd504ee0dfddef2716ccfca82724a86a4136989229d08c96fd9d2037ecd14765487235a9d85316ae48             6376 piduino/binary-amd64/Packages.bz2
- 67a6cab2f1da778281c430d59b965a3695faf758e6fb35ed9a82584fe8d619e1370038dfaa71de2ec95376ead93067d7f4c5c6367fa78e259a07374df01d0b39             6506 piduino/binary-amd64/Packages.gz
- aec33eecf81248e84669c95471d8509320fe48bfced7e40132b196b2eba873103137ff5f3e5af2ccd46dc14199a368d59f89c285e42bfa9ab910a418fc692ac9            44303 piduino/binary-arm64/Packages
- cacec243ede425d9977cccf7e56e0409a531b55d913fd02b24ad16de90971d1e6a0157ad10cf3a1beab03f0b504797c83e8c33507c1cf45996cd69127a91ff37            10709 piduino/binary-arm64/Packages.bz2
- 2559bd28eb38b2b80c20fcda3e25038a15569f044e2ce5c746400354c8e83750b6f908de50894d8492f2dec73345810d8cc7a6b8b2eeffe06207d062622666dc            11328 piduino/binary-arm64/Packages.gz
+ 2ccdf8c37ae3a6e5ea7402c3b32a644918a8e7391ffb178abbb255041ee99da47534b6f34898b55cbeddeb6d95c0e2cf1d4cb4bda5c139876f9dfba9cd412387            23312 piduino/binary-amd64/Packages
+ a2185fff02fa9af737cc6a79fcf9b891b5d45d5c89c8e864ac86e89892c28babbf8280c51762087ede94d9ad6696f34dd8dc4a8f288af25c1d36c9b771a4c50f             6377 piduino/binary-amd64/Packages.bz2
+ 44af604efcad0401cdeb0ed76b1ce9899b0f82859e836572cd9e61db56332f627cf4141fc4e6ac5615c1978115257425ea69d5d987ee5a4a5f5c2417d64c2ef3             6510 piduino/binary-amd64/Packages.gz
+ c8180e8ad8325c78c511a9b9498ff49340abfcb4c0214c712a3e3f99e0c18507ba4387a227d5578c5dec805c86c59bbb84f3155dd9e8defdf8478e37a4376464            44303 piduino/binary-arm64/Packages
+ 79bd00d3aa4afd0dce13aaab2b55b7054f2e9e0eb20828856b04ed54dd39ad2e9ba88a7f5ca7463c1a2c2b44577fe76dc82d089754a1739a18b7fbe28e4c04c1            10683 piduino/binary-arm64/Packages.bz2
+ 834f84b7a3ac11d78f91b050d4bd9b54adb7938ae4f3d51403a74b550424bc5970e06bcede08e42b739b23fafcdcb78b64f8d76c7e94aae1e2a9d36f3e47d7ac            11331 piduino/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIyBAEBCgAdFiEELQ8ZrLnMIW7waF+fxsw5f5yUR7cFAmsyzg8ACgkQxsw5f5yU
-R7dKgQ/1G9Z5MQEvv5ViMNK1YI96RaSvFlLLnO4ExbdIyfSeiSJINObQJcoka7u8
-JcrpOVFDFeS3c5gpQ068TIw0k/duo+Hg20W9CSMLkjK61ixPrgs8GUf0sTdFQHBA
-0Ry+pbKO6zm9tiJEmhnDgAd+Ga/B/PuA8utUmUPpI3ezjTT2KWpFiDqCopmVyvGP
-SPSfsouuM0E5UsE2z5++NAxRne7Voma0wJh9PuTOB1GLKGzwV+G6UnQQjCxrbIui
-Q4SiEzeYBk/502TLJd/Pl+Y0NxiazYrzPn2UyEcn3hNPSSBuxuq2lYcOVjSVbRu5
-ldDwTMN6g7JcUoO0GmcqmA39CC1Wk4bM1U4N56V1WQy8Ix5gmJQK45gCjpb/B8Oo
-ak+AnCsv63f8bSvdhbPKGBMKHENHJXLUhp1ca/MjQwFBFhC6wt5Y0Bxhmp1c+7L6
-LRb1l/UsSyogF/SeD0zP5BSuPKFOObZ8oiRjvUIAHqDFiGSOLzwX6B7eyY34IhA7
-oNCtClzH44XEKW8z0WFgChpaDt9h6bxa3QTVQtkUIc+eulhOyZ0nj/dhdUCwJwli
-enPbgr1Di5WVwugVVV/Wzpaey/n5Z0rT/mR+/mkh7NNldxOciliJZZBGcYfEbpix
-VPKFKl1bqQutORirKTeFoZsEf3yo3AhZ47gmWxx5OLKNpQPAHIh1BAEWCgAdFiEE
-UT4S9LCIinpPT+Y0E1x/h47sppUFAmsyzg8ACgkQE1x/h47sppV4cQEAl2+RYyfS
-Ri9pjKHWw1aYn1EfcBZusqL2rofKTHmeGAYA/19ajnRIA8OdGrADBbAKim6AM795
-Mow08LFFoWzuU/AD
-=dUNR
+iQIzBAEBCgAdFiEELQ8ZrLnMIW7waF+fxsw5f5yUR7cFAmsy2+4ACgkQxsw5f5yU
+R7ejow//b/AKThtHyQg05xBU/YJU98zl2HkfaHD2xdklOSxC3Ihqe9XxMKKu/hSF
+SXD1GPa5+hpU5po3urtOreegeV+QxzHxmewCkaLX9dRO/zhBAnzaAgMZJ/xIS1Ro
+RBDgbYRfwGsxiGVTbVtBL9vqEicHYRIoYIo6IXNdrnQfhA26iSxF2Fy8T5+F0Vqb
+KUxe1dT9WD+CuaOZWpifG2IdrXzkmCzmN/fpZHSx2M2+NTliT8268DipKyrgDQE/
+B5kkjNo1BH2YjcIBi7X/kj+4AqmJ4TOP+ogOthN1YrsBc0Dis680sMYTkzs1cisj
+EFoWNvzvNAKKLXhoiSGas7h9dNoncqclBU4gpWCjWokBwXbxmCoqJcDkAKbWCVq7
+vSzTVqTaORFtvfGAp7xZ3khHrgWV5ApQOsy/5dnnYllastzpbfqUMobUK+rxdCpK
+VCgmgWPSLUkTdM79wB9pVYmT+GAqKmGwvlJakrtSpAjLTH03dS7paSnP9fBGIFOp
+4TJ11wO/k7r8be9/eAnWOzHxva94DPOvlGXoDa06oWuZgtSB0Ual5S85X9sCWn1x
+Ig+g62Ig7/gi5fXtj7ZfWpMZ5v4aaMn+CuQRrXIvDy/DNLB/7EljFHXjQmlWOD4K
+urkaA3fwXBFWIK0z0em/LRwPI/FV8bcU/gglM1l9pItETJ1LyIKIdQQBFgoAHRYh
+BFE+EvSwiIp6T0/mNBNcf4eO7KaVBQJrMtvuAAoJEBNcf4eO7KaV4nkBAN2FXgUC
+teFQ9Bj4h+syFU8ZnAEyi4Cx5cuaaqOTMGPxAQCbEwF7s32VOT7HfaKEeoaGgMiV
+CxSC4E5KZEnl7MOGBA==
+=k3V3
 -----END PGP SIGNATURE-----
