@@ -1,34 +1,34 @@
 Architectures: amd64 arm64
 Components: piduino
-Date: Tue, 29 Dec 2026 23:32:09 +0000
+Date: Tue, 29 Dec 2026 23:33:07 +0000
 Label: apt.piduino.org
 Origin: Piduino repository
 Suite: trixie
 MD5Sum:
- 14fbe55d7a11c539382961dd7e888aa5            23312 piduino/binary-amd64/Packages
- 8990b3c2591deb8ea4fe6f2f1f111221             6385 piduino/binary-amd64/Packages.bz2
- 722f6e5bd86557d7056b4365666a5f90             6506 piduino/binary-amd64/Packages.gz
- 01ff9a0060644266c074287d290771e7            44303 piduino/binary-arm64/Packages
- 9c406bd818be5c6b535d6f6db6957244            10690 piduino/binary-arm64/Packages.bz2
- e762046443210347e0ed7ec9ebe0d0e0            11356 piduino/binary-arm64/Packages.gz
+ f36ba1c5721d69d1aed2a4cd43e66ce2            23859 piduino/binary-amd64/Packages
+ bb18a2bca3eeac7f90e5f08754f0d6b4             6399 piduino/binary-amd64/Packages.bz2
+ ba80e65a44adb19637a504906c548c67             6496 piduino/binary-amd64/Packages.gz
+ 841a4b5525f1e218da8d301d395c30ef            44851 piduino/binary-arm64/Packages
+ 3f8b393c9ddf13a981452efecf32ea93            10694 piduino/binary-arm64/Packages.bz2
+ 9e97f0b8483bfbd6996bba5acfcb4aff            11338 piduino/binary-arm64/Packages.gz
 SHA1:
- 2b2e49ee83c4c5bc391d4b9ad4f897b1eb54d1e1            23312 piduino/binary-amd64/Packages
- 2000a6b19132d59b427f64424cbd8f4afd0fdd4e             6385 piduino/binary-amd64/Packages.bz2
- 007f87988c9fccc876930985761dfdb6938bd81a             6506 piduino/binary-amd64/Packages.gz
- 2b9e95dc1a6392e43ac124442b8b858f4e17bde7            44303 piduino/binary-arm64/Packages
- 8a057ff1b9b578a3506757505d77c3e1fdca0bc7            10690 piduino/binary-arm64/Packages.bz2
- a9b362be96c15f430991fc7baf7523485823ff8a            11356 piduino/binary-arm64/Packages.gz
+ 3eebf70bdcdb4c379318af6295289831ed435c96            23859 piduino/binary-amd64/Packages
+ 34f5b236c88cb7242e8635cbc552fd7f0b117103             6399 piduino/binary-amd64/Packages.bz2
+ 609a3d127f9895c2452a7cae132b936e0d9ba22e             6496 piduino/binary-amd64/Packages.gz
+ 878066d4a101aa864a00a880fa440b71038b65a0            44851 piduino/binary-arm64/Packages
+ 2815dbeb752a671da653fee0a601e5719d9b8e83            10694 piduino/binary-arm64/Packages.bz2
+ 0de7fa23e1947626e4e407abb244ef3975e0027d            11338 piduino/binary-arm64/Packages.gz
 SHA256:
- aa4d28729412e9386087a16271f0602028e4f54d1cc5ab120ecbd4262007cc71            23312 piduino/binary-amd64/Packages
- 9f60c538114364b8f3b113d43fd16137d82e544b257db480f92cb1427e6428e5             6385 piduino/binary-amd64/Packages.bz2
- ea5a5f873a415c5f1d95afcd994013f212b067e707f19eae43de644834b6e4f7             6506 piduino/binary-amd64/Packages.gz
- e35819eca05870315aacee43a8acac982c6dea990b29aa199abdf0608620227a            44303 piduino/binary-arm64/Packages
- 83336d736bb5e23a256e3599ddc4c357c5771fa8456b1f78f15f5c8d2400ba55            10690 piduino/binary-arm64/Packages.bz2
- 4ca75d256a29cf79bbee0c7e8a30c9313733a90ed3f4eeb2ba9700c5360a987a            11356 piduino/binary-arm64/Packages.gz
+ bb7a23a54dc4eb021ad905bc38f9f2269eb6fb56b1827c30d8290847e313dce2            23859 piduino/binary-amd64/Packages
+ 839727ccae73e1b2218760cd6996d527aa2a812d5d50117cd1c601cb8c612d6b             6399 piduino/binary-amd64/Packages.bz2
+ 8575f37a9b8bb1cc8e9179ee595695ea0e27617a31cf46b62c11ffdea80379a1             6496 piduino/binary-amd64/Packages.gz
+ a4c29c157803503524741b61473b329725bed2a7356577d3c910211c715fc5aa            44851 piduino/binary-arm64/Packages
+ 46aebb69a4474f9e4fcbd56a52d07d73f89695a8f643a3f995e81ac7c5a6af26            10694 piduino/binary-arm64/Packages.bz2
+ 66c4f340abfa920f31dbb213a15ce3cf7c28392284fd9db1b187b521ce629221            11338 piduino/binary-arm64/Packages.gz
 SHA512:
- 0d0c7ff0df79f879418dd8f52ad7acf97bf63ff951e914a9633fdb76f471f8ee9831db4665445acbaa8b9afb86dd1f025e04ad45ccb45fb8571f755cef73308e            23312 piduino/binary-amd64/Packages
- ae28f9dee5853534fd2866eea5f3b328259891899f5f0482f43f92b3586d3f1eb5175d1206b26329ef0d345d85893942059a0dcffdae5bca2cf4b7ac9503d64e             6385 piduino/binary-amd64/Packages.bz2
- d51abcc547cba17a3745fa41b14061e7d7c96460a73859ec309868bb098537056981c038cb862bb81312fda532cd96f4cebd67cb3ce157e93a543a37e5536543             6506 piduino/binary-amd64/Packages.gz
- f46eb9e6ea8e08cbfe4ffb5dbc54d990e70219474873cee42095a41c972f6bf8715fb1ab545b67b11cee89d86586896e46028a7703b6d9b6e7e99c7c9f3e61bc            44303 piduino/binary-arm64/Packages
- fb3e6d7c83f2086d4efe64c071a62b69eef6bca1f11d1bd4f598b5261938203053c14c57b685931c1ad1c2436672214bc9d1689e9484457cdd5a1e2751592a24            10690 piduino/binary-arm64/Packages.bz2
- c28e609b72dab82eb5ed411f050d0a201d58c0eb589298c713850c901b40701d38f8bebb583a25d9f00bb3ef30231bf1fd8edbf2f75f27df11fc3d473c3a158b            11356 piduino/binary-arm64/Packages.gz
+ dd0215ef26aa22cbf763486bf001e941c43cfdda890154d92ade6a86dc36d28b1fb9fcc35b17df033fb44b1f941665679a8687f0c5b9c8533b46f8526247841d            23859 piduino/binary-amd64/Packages
+ aed61eff427b02517576e00d5356d91a3a462d7e569517d66eb46568e05b74a0a9b669ba7931473078732e784af0fb6ae7b911f5a395a7a9b1be18fb58253024             6399 piduino/binary-amd64/Packages.bz2
+ c61cec8a8fadb5d20253864a1531433948b9468e69986f78f367be1a2f48a20b3866dd677d00be572ff877656410d643a691ae508898f5fc58e0d28459c4fab6             6496 piduino/binary-amd64/Packages.gz
+ d64aae1fcecd729bd593014775f596f8a7e7e3c56211394010b6e4622f137ce97a09f3c7be0ff767fed836262312f65d4b82d7070af35c1958a8d34a604cd59f            44851 piduino/binary-arm64/Packages
+ 384b13db53cc8eeeb331e8714db188a6b5fc09f55406cfcbe4950c4915f76353cc4ba830b0bb2ceebb594a35ffba5414d993605b035e64bbb523a58c3f85bd00            10694 piduino/binary-arm64/Packages.bz2
+ 97f03c95503ce16da8cb48a889dbcb374d2a8f6800b189dad9d4485fdaec2b5c194eabd10e162bb4b19dbd515f0f589f1d577b5ed4ee8afa24301ed155371c4f            11338 piduino/binary-arm64/Packages.gz

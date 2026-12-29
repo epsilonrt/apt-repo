@@ -695,23 +695,6 @@ Description: radiohead - Packet Radio library for embedded microprocessors (libr
 
 Package: mbpoll
 Architecture: arm64
-Version: 1.5.2
-Priority: optional
-Section: utils
-Maintainer: Pascal JEAN <pascal.jean@piduino.org>
-Installed-Size: 52
-Depends: libmodbus5  (>= 3.1.4),libpiduino (>= 0.5.24)
-Filename: pool/bookworm/piduino/arm64/mbpoll_1.5.2_arm64.deb
-Size: 17432
-MD5sum: 275d83927586c31096fd4fb6acbf0e7f
-SHA1: d30418315e51efde553e8610cdfdaf41716b6db6
-SHA256: 07e684d1c19be314dae635d072ad4a3b396ace7584c6b0b3f1ba1c7624631143
-SHA512: 7224b90f5838ac3cad2a524fd1c3925fb89d41aefe50c3cbbfaf89745e5af74f9fb6fad7cfd8df7514b14ee4d6fc6b6db763c29c2947b098f13b2b1fa0a26b13
-Homepage: https://github.com/epsilonrt/mbpoll
-Description: mbpoll - ModBus Master Simulator
-
-Package: mbpoll
-Architecture: arm64
 Version: 1.5.5
 Priority: optional
 Section: utils
@@ -757,6 +740,38 @@ MD5sum: 82cdfd9966502c57a303f5e851d1fa2b
 SHA1: 1c5ea93d24f4a9f44736d980ac71e95921d34877
 SHA256: 1bc0b5a130b94a488244af2e6473908a7cff1efecfef9da228d319743499942f
 SHA512: ed214c9fd6eb1160bc3a4c73049a8ca8e6487a3c968c1152028101676ee3fa5faa73546dc3fdac3f2816dc710426e0837878c3521ee630929ebee6d244027251
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+ mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
+ It uses libmodbus (http://libmodbus.org/).  
+ Although the syntax of these options is very close modpoll proconX program,
+ it is a completely independent project.
+ .
+ mbpoll can:
+ .
+ - read discrete inputs
+ - read and write binary outputs (*coil*)
+ - read input registers
+ - read and write output registers (*holding register*)
+ .
+ The reading and writing registers may be in decimal, hexadecimal or 
+ floating single precision.
+
+Package: mbpoll
+Architecture: arm64
+Version: 1.5.7
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 103
+Depends: libmodbus5 (>= 3.1.7), libpiduino (>= 0.8.3)
+Recommends: piduino-archive-keyring
+Filename: pool/bookworm/piduino/arm64/mbpoll_1.5.7_arm64.deb
+Size: 22444
+MD5sum: 1c22e0a85a6b5402814182394741a466
+SHA1: 49a693099b2b5662a4779a8513bc12c78cea2e89
+SHA256: 6caab70f94a4ec6813f30eb258f856fe95e786c75e18798cd917f6cb97fa1293
+SHA512: cfe142799a56bd388070c9e3f4fc19f92786390f1c7ed2d85f192911d5688594815c1670886f64c3b92dd26659eb354d87431eacb46e8f1e8b65b3dd9c056af8
 Homepage: https://github.com/epsilonrt/mbpoll
 Description: mbpoll - ModBus Master Simulator
  mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
