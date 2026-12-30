@@ -190,28 +190,6 @@ Description: library for the Modbus protocol (epsilonrt version)
 
 Package: libmodbuspp-dev
 Architecture: armhf
-Version: 1.5.1
-Priority: optional
-Section: libdevel
-Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 326
-Depends: libmodbuspp (= 1.5.1),pkg-config,git-core
-Filename: pool/bookworm/piduino/armhf/libmodbuspp-dev_1.5.1_armhf.deb
-Size: 72834
-MD5sum: 871f5b2745eada6d3502938d4143953d
-SHA1: 9cb4acdaab398fe19cb30f38b24bff9fa0230f82
-SHA256: 6795a7ede7715d14ae44d2903464298442ee2822a97c8c2437d3e1b1f9d5bf50
-SHA512: 1376d85449ea77b03c15814f5b125739866f9caee5f662a707393132fc3f5cd703670bad3635cf52f5cdff611d04faa6fec2f1da13ddfb13ba7e0a872fd96a81
-Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
-   A C++ wrapper for the libmodbus library, to send/receive data with a device which
-   respects the Modbus protocol. This library can use a serial port or an
-   Ethernet connection.
- This package provides the development files.
-
-Package: libmodbuspp-dev
-Architecture: armhf
 Version: 1.5.2
 Priority: optional
 Section: libdevel
@@ -254,26 +232,27 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
    Ethernet connection.
  This package provides the development files.
 
-Package: libmodbuspp-doc
+Package: libmodbuspp-dev
 Architecture: armhf
-Version: 1.5.1
+Version: 1.6.0
 Priority: optional
 Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 3659
-Filename: pool/bookworm/piduino/armhf/libmodbuspp-doc_1.5.1_armhf.deb
-Size: 984884
-MD5sum: d8b2673f5c10cc2d3d74ee6d9c8337e1
-SHA1: b88e4e7708f874f42b93510c1f3dba8220ec5faf
-SHA256: aa758cfccbdfd49e1633bbca2fc9e66a0c3b7ad7caabc0d97313c7ad52bd7076
-SHA512: abde95085d3b3b390868dad839357820504b3bd04bd840c796cd3a435e357c1d822e8a8ce4cdd50d798e6db6847762178825116f2e987e5e738136bd2662a90a
+Installed-Size: 331
+Depends: libmodbuspp (= 1.6.0),pkg-config
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-dev_1.6.0_armhf.deb
+Size: 74146
+MD5sum: 6f8f8deaa807c305312d903c28b9f04f
+SHA1: cfe7305468bbdff92fea5168002404d8c8a24e04
+SHA256: 490a460e2454c59a8805f36355730758ddf9940484af1532c11182812506ac58
+SHA512: eb3a04084a944f672700a6071cdc7345d6f2ee1317857a029475da0ebacc4bfa44f4300dea2a5fa53dfe464eeb204bd39de1931d83acbe0346bac44b6cce9352
 Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
-   A C++ wrapper for the libmodbus library, to send/receive data with a device which
-   respects the Modbus protocol. This library can use a serial port or an
-   Ethernet connection.
- This package provides the API documentation.
+Description: modbuspp - C++ library for Modbus masters, servers and routers
+ libmodbuspp - C++ library for Modbus masters, servers and routers (development files)
+   A C++ library to write Modbus masters (clients), servers (slaves) and routers,
+   over serial lines (RTU) or Ethernet (TCP). They can be configured with JSON
+   files. It includes its own patched copy of libmodbus.
+ This package provides the development files.
 
 Package: libmodbuspp-doc
 Architecture: armhf
@@ -317,27 +296,26 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
    Ethernet connection.
  This package provides the API documentation.
 
-Package: libmodbuspp
+Package: libmodbuspp-doc
 Architecture: armhf
-Version: 1.5.1
+Version: 1.6.0
 Priority: optional
-Section: libs
+Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 1624
-Depends: libstdc++6
-Filename: pool/bookworm/piduino/armhf/libmodbuspp_1.5.1_armhf.deb
-Size: 196932
-MD5sum: 468e384df5115b6890d6c7216f2dd800
-SHA1: 24a50b6239120a854be65dbd2f5bafcdf9baa847
-SHA256: e8faec818b260a58d51d5e8efc7729523e8eb1632c23238f0354c8337cc0a807
-SHA512: be4a57bb4f4e256294711fa0ef8b646e782f0cef4f5802ab5816c23fdaf622b953ef732cf8f20c04d8e684fa575dcdb165d2125094f950ae2a82bbe6feef461b
+Installed-Size: 3737
+Filename: pool/bookworm/piduino/armhf/libmodbuspp-doc_1.6.0_armhf.deb
+Size: 1013298
+MD5sum: 6ac313e7e3e8d83ce62f7cc3c5c162df
+SHA1: 29df54432524279c53d5be79ebb72d4f56369293
+SHA256: de8e574aa29b4d942c7a4d6883ffc8040a5ac35948cf830aaa228345e6a036b3
+SHA512: 65216997797cd115f300731f4491bd6dfcc657c569ca4d7921c0596c4773ddabba4fbe3d4ed9fc167b95465e51a93c92ca04d92b6b17676886e7641fd8fecd6f
 Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
-   A C++ wrapper for the libmodbus library, to send/receive data with a device which
-   respects the Modbus protocol. This library can use a serial port or an
-   Ethernet connection.
- This package provides the shared libriairie itself.
+Description: modbuspp - C++ library for Modbus masters, servers and routers
+ libmodbuspp - C++ library for Modbus masters, servers and routers (documentation)
+   A C++ library to write Modbus masters (clients), servers (slaves) and routers,
+   over serial lines (RTU) or Ethernet (TCP). They can be configured with JSON
+   files. It includes its own patched copy of libmodbus.
+ This package provides the API documentation.
 
 Package: libmodbuspp
 Architecture: armhf
@@ -381,6 +359,28 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
    A C++ wrapper for the libmodbus library, to send/receive data with a device which
    respects the Modbus protocol. This library can use a serial port or an
    Ethernet connection.
+ This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: armhf
+Version: 1.6.0
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 1771
+Depends: libstdc++6
+Filename: pool/bookworm/piduino/armhf/libmodbuspp_1.6.0_armhf.deb
+Size: 214118
+MD5sum: 16449436388b477cb7a42f1bff5d57e7
+SHA1: 2d18241b1378015e4be9f7fb1cf2a3ce4c5ef04c
+SHA256: 327f0de7b9f959fd9edbdaced7f96f609ed877004559bb8a54614a7bdac7fbfe
+SHA512: bc2b653e8c22298437db1fe9b414824ce1088f96bedeaf159ccd87a27463a2578fb3c0eba92b80536f38967cd2e5404a691fc8bf7783c61e6c08046382e6615a
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: modbuspp - C++ library for Modbus masters, servers and routers
+ libmodbuspp - C++ library for Modbus masters, servers and routers (library)
+   A C++ library to write Modbus masters (clients), servers (slaves) and routers,
+   over serial lines (RTU) or Ethernet (TCP). They can be configured with JSON
+   files. It includes its own patched copy of libmodbus.
  This package provides the shared libriairie itself.
 
 Package: libpiduino-dev
