@@ -695,38 +695,6 @@ Description: radiohead - Packet Radio library for embedded microprocessors (libr
 
 Package: mbpoll
 Architecture: armhf
-Version: 1.5.5
-Priority: optional
-Section: utils
-Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 66
-Depends: libmodbus5 (>= 3.1.7), libpiduino (>= 0.8.3)
-Recommends: piduino-archive-keyring
-Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.5_armhf.deb
-Size: 20024
-MD5sum: c2cb584f52e8c91f92ca47a8d18c07b3
-SHA1: b06015b3eb30046ffcd8323120fe287a9bdb5e7f
-SHA256: 3ff112b31fe9fd68eb95518847d3203c922c6157c6e01dbb694b51b44e05769d
-SHA512: b22e766c0d7932bd2ca7ec9ef47ec93cdb33bb5cb66fa0069fc677dba078416f6c72a8af28cbabe3d95050982f7a396a289a760d3f81b17137c42ede6efa02a5
-Homepage: https://github.com/epsilonrt/mbpoll
-Description: mbpoll - ModBus Master Simulator
- mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
- It uses libmodbus (http://libmodbus.org/).  
- Although the syntax of these options is very close modpoll proconX program,
- it is a completely independent project.
- .
- mbpoll can:
- .
- - read discrete inputs
- - read and write binary outputs (*coil*)
- - read input registers
- - read and write output registers (*holding register*)
- .
- The reading and writing registers may be in decimal, hexadecimal or 
- floating single precision.
-
-Package: mbpoll
-Architecture: armhf
 Version: 1.5.6
 Priority: optional
 Section: utils
@@ -772,6 +740,38 @@ MD5sum: c851973a82f509628b863ed5007d2e74
 SHA1: 1c14286d3993815ae15ee98192ffe05b8ca70656
 SHA256: c3b7f76befcc60094f7a35e309737b98dd4a2c2b175a7b50425965b2a3c635ee
 SHA512: b61ff815d84c2ba6fe006fb2084154fe8441f3a016aa73115263150a75c9600b0777535015100a741cd3ad31e864bb8ecbd945a5ce60440af32ab9be794cd7fd
+Homepage: https://github.com/epsilonrt/mbpoll
+Description: mbpoll - ModBus Master Simulator
+ mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
+ It uses libmodbus (http://libmodbus.org/).  
+ Although the syntax of these options is very close modpoll proconX program,
+ it is a completely independent project.
+ .
+ mbpoll can:
+ .
+ - read discrete inputs
+ - read and write binary outputs (*coil*)
+ - read input registers
+ - read and write output registers (*holding register*)
+ .
+ The reading and writing registers may be in decimal, hexadecimal or 
+ floating single precision.
+
+Package: mbpoll
+Architecture: armhf
+Version: 1.5.8
+Priority: optional
+Section: utils
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 91
+Depends: libmodbus5 (>= 3.1.7), libpiduino (>= 0.8.3)
+Recommends: piduino-archive-keyring
+Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.8_armhf.deb
+Size: 23770
+MD5sum: 7060c9375cf5b1ce3daf8a0729cac0a3
+SHA1: 72f814eddba9ab86e422223b5fd9529aea870b5d
+SHA256: f43572920f788338efc213c8e8e81f070f22a6d04def474177006bb98b3c5d8e
+SHA512: 42a00b6e27830c1c5e84e9bc123b364cd2d70e7c4089a212ea5b7624b9fe7b28b69e169e1b0d543a1aeb2fe9ebf944b5b26cc8bc1d0652e379e02a3b4d9f1d2a
 Homepage: https://github.com/epsilonrt/mbpoll
 Description: mbpoll - ModBus Master Simulator
  mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
