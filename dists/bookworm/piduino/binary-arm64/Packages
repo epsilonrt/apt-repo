@@ -190,28 +190,6 @@ Description: library for the Modbus protocol (epsilonrt version)
 
 Package: libmodbuspp-dev
 Architecture: arm64
-Version: 1.4.1
-Priority: optional
-Section: libdevel
-Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 325
-Depends: libmodbuspp (= 1.4.1),pkg-config,git-core
-Filename: pool/bookworm/piduino/arm64/libmodbuspp-dev_1.4.1_arm64.deb
-Size: 72612
-MD5sum: ff4beee63166bb7485a88656d167ec6d
-SHA1: f61b9fe1319428c68bd037bc5a3ecff319c35ba7
-SHA256: 0dded8550c977f6da64645e67742e925155476dce0f9d8c8f6ea80dbf998d7eb
-SHA512: 1b1431947964279d0eac775545ff9630c8bda98d786084fe40200b43727db6baa8c02587f9e766ea214807a41ede886faea67c04dd912d19f07283c919130eeb
-Homepage: https://github.com/epsilonrt/libmodbuspp
-Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
-   A C++ wrapper for the libmodbus library, to send/receive data with a device which
-   respects the Modbus protocol. This library can use a serial port or an
-   Ethernet connection.
- This package provides the development files.
-
-Package: libmodbuspp-dev
-Architecture: arm64
 Version: 1.5.0
 Priority: optional
 Section: libdevel
@@ -254,26 +232,27 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
    Ethernet connection.
  This package provides the development files.
 
-Package: libmodbuspp-doc
+Package: libmodbuspp-dev
 Architecture: arm64
-Version: 1.4.1
+Version: 1.5.2
 Priority: optional
 Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 3646
-Filename: pool/bookworm/piduino/arm64/libmodbuspp-doc_1.4.1_arm64.deb
-Size: 980624
-MD5sum: 321780df0f0ef2b7ee9cb1dac85567c0
-SHA1: 29c58a5d0aaba1115502493ee7f32ac8edff0907
-SHA256: bc0e43e9651edc98c29751863181138cbf92b99fd5c49327844817378116cf94
-SHA512: 5839bec47299ab9d794258730e7395cf87f7f461e3c9cc6229086e5cd965d58f008acc3b1edf3935f6cdc53ea12e83c43696aab76189a9cb631b69ec35867e59
+Installed-Size: 326
+Depends: libmodbuspp (= 1.5.2),pkg-config,git-core
+Filename: pool/bookworm/piduino/arm64/libmodbuspp-dev_1.5.2_arm64.deb
+Size: 72894
+MD5sum: d4116ee595257092c48f1885d1ef6532
+SHA1: dea29a07a8c02d58c9f89ff64a5a026df3593644
+SHA256: 1e8d416ea61f289e2955b9b4b30c0990bdc0461f62bce73158382cc9b6eeaa12
+SHA512: 058a9ca51b1f58946fbb1e1e7a3c85f1cf09373cc94dd64dc87e45a63bb15f45cb84611c0bf44aec3e67fe0f8c64cbf4f8f1e2d750fb477655d1baba5a9a82a4
 Homepage: https://github.com/epsilonrt/libmodbuspp
 Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (development files)
    A C++ wrapper for the libmodbus library, to send/receive data with a device which
    respects the Modbus protocol. This library can use a serial port or an
    Ethernet connection.
- This package provides the API documentation.
+ This package provides the development files.
 
 Package: libmodbuspp-doc
 Architecture: arm64
@@ -317,27 +296,26 @@ Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
    Ethernet connection.
  This package provides the API documentation.
 
-Package: libmodbuspp
+Package: libmodbuspp-doc
 Architecture: arm64
-Version: 1.4.1
+Version: 1.5.2
 Priority: optional
-Section: libs
+Section: libdevel
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 1824
-Depends: libstdc++6
-Filename: pool/bookworm/piduino/arm64/libmodbuspp_1.4.1_arm64.deb
-Size: 204056
-MD5sum: ac81c4e259e6c4c607b7917902872fd8
-SHA1: 5439b069f30ad0ad9df9d5332f7e779480e43fc6
-SHA256: 8b32264f26cdc5823b2e3526a6d9ae9a12ae90e05f13085392c21b3dce60b048
-SHA512: 9d07c1f6a698ae66f925d25f704de652442012e1c8b37cbd0a413aa7ae205fbf898862b2e983122babe9236babb161b16179b6326df970cacf60ec90a7f30d63
+Installed-Size: 3727
+Filename: pool/bookworm/piduino/arm64/libmodbuspp-doc_1.5.2_arm64.deb
+Size: 997796
+MD5sum: cc18bfc567b2bc505fdd269293b55095
+SHA1: dc2c3eb51cc0a63a3f053cd193589547b6472c3e
+SHA256: 308b5e764ae5bee17e46c8aba3b1b9e76e70b0a0ed5d4e3591375e02ccb9efdb
+SHA512: fbfb41f418febcbc1056241936a8dca5faf27910593a1bc045eee6a3c192487e8389ef3713182bffd0560fa6e8222aeb0c182dc47ac950db48e4200199d2b9bd
 Homepage: https://github.com/epsilonrt/libmodbuspp
 Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
- libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (documentation)
    A C++ wrapper for the libmodbus library, to send/receive data with a device which
    respects the Modbus protocol. This library can use a serial port or an
    Ethernet connection.
- This package provides the shared libriairie itself.
+ This package provides the API documentation.
 
 Package: libmodbuspp
 Architecture: arm64
@@ -375,6 +353,28 @@ MD5sum: f9e0b174cf7eb2fc01459d44221c661d
 SHA1: 111a4d77234c7908b4fb475f32d387ba9b240b03
 SHA256: 7c43c98acc7d44acb1d250179000a828b37f5d625cc86b40acc7f42fd1bb0be2
 SHA512: 6d5c562499cb09caa8bd87e7da2a58d2949ae402090d59e3694589070a8cae0ee5c2b25d9d8501accd2b9d398c8e1e6d35cf5c196a3119139f5eca5cf91f9c51
+Homepage: https://github.com/epsilonrt/libmodbuspp
+Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
+ libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
+   A C++ wrapper for the libmodbus library, to send/receive data with a device which
+   respects the Modbus protocol. This library can use a serial port or an
+   Ethernet connection.
+ This package provides the shared libriairie itself.
+
+Package: libmodbuspp
+Architecture: arm64
+Version: 1.5.2
+Priority: optional
+Section: libs
+Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
+Installed-Size: 1830
+Depends: libstdc++6
+Filename: pool/bookworm/piduino/arm64/libmodbuspp_1.5.2_arm64.deb
+Size: 208334
+MD5sum: 73097333ce28a769b101938130b120da
+SHA1: 0e6d892631167673cbcf88220d086e6c916ffc44
+SHA256: 840cdc9589ba2cf1dd95e168e413e9ced905934dbcd722d57c1c904ef1cb5437
+SHA512: 2c41e873d4833693130de8c4bc3ff866c57bdda9ce9d6b79d9bc47181283d69c7fcd834fc10eade9164ac74a4d777fabe2e9b92a27f8e856e82bb7e6dbbefe39
 Homepage: https://github.com/epsilonrt/libmodbuspp
 Description: modbuspp - Much more than a C++ wrapper for the libmodbus library
  libmodbuspp - Much more than a C++ wrapper for the libmodbus library (library)
