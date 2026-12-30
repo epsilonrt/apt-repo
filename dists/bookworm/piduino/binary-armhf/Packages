@@ -695,19 +695,19 @@ Description: radiohead - Packet Radio library for embedded microprocessors (libr
 
 Package: mbpoll
 Architecture: armhf
-Version: 1.5.7
+Version: 1.5.10
 Priority: optional
 Section: utils
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 66
+Installed-Size: 91
 Depends: libmodbus5 (>= 3.1.7), libpiduino (>= 0.8.3)
 Recommends: piduino-archive-keyring
-Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.7_armhf.deb
-Size: 20112
-MD5sum: c851973a82f509628b863ed5007d2e74
-SHA1: 1c14286d3993815ae15ee98192ffe05b8ca70656
-SHA256: c3b7f76befcc60094f7a35e309737b98dd4a2c2b175a7b50425965b2a3c635ee
-SHA512: b61ff815d84c2ba6fe006fb2084154fe8441f3a016aa73115263150a75c9600b0777535015100a741cd3ad31e864bb8ecbd945a5ce60440af32ab9be794cd7fd
+Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.10_armhf.deb
+Size: 23882
+MD5sum: 18a141eb9b73770712e1d6e4b31aa247
+SHA1: 9bc6d27b91c03e9e36733f1099a2e9e09cfa223d
+SHA256: 877c1338db092c445eeb3ac7432f1c1a5f8b63b87519f9b50b1c911d991eb1b1
+SHA512: 823899aeccca3eee92655bb55c3af186a1ae208dd862ad6942d2433bf1068c17e0baac41c42a06c1e124990cfcacd2371480b1ab441e6fdaf498fe40cd91cd8a
 Homepage: https://github.com/epsilonrt/mbpoll
 Description: mbpoll - ModBus Master Simulator
  mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
