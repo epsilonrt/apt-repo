@@ -727,19 +727,19 @@ Description: mbpoll - ModBus Master Simulator
 
 Package: mbpoll
 Architecture: armhf
-Version: 1.5.8
+Version: 1.5.11
 Priority: optional
 Section: utils
 Maintainer: Pascal JEAN <epsilonrt@epsilonrt.fr>
-Installed-Size: 91
+Installed-Size: 92
 Depends: libmodbus5 (>= 3.1.7), libpiduino (>= 0.8.3)
 Recommends: piduino-archive-keyring
-Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.8_armhf.deb
-Size: 23770
-MD5sum: 7060c9375cf5b1ce3daf8a0729cac0a3
-SHA1: 72f814eddba9ab86e422223b5fd9529aea870b5d
-SHA256: f43572920f788338efc213c8e8e81f070f22a6d04def474177006bb98b3c5d8e
-SHA512: 42a00b6e27830c1c5e84e9bc123b364cd2d70e7c4089a212ea5b7624b9fe7b28b69e169e1b0d543a1aeb2fe9ebf944b5b26cc8bc1d0652e379e02a3b4d9f1d2a
+Filename: pool/bookworm/piduino/armhf/mbpoll_1.5.11_armhf.deb
+Size: 23958
+MD5sum: 06defe468c0b279c057bbdc4a0d1c530
+SHA1: 001e807bf3d99121c94fbf44ff807cfd05fde2fe
+SHA256: fd04ee3c7610cd5684c4bb2170fd84a28b32020d00c4448ed75c4ae908abae42
+SHA512: 77c60743eddf25d15ae87ad6f13bd6290a1cac18d880e5a39ed79f9d7a69311bed555c26644f0f2864fcf8936bc474ce7604955ce1c0b7ee6f2b33a68463955e
 Homepage: https://github.com/epsilonrt/mbpoll
 Description: mbpoll - ModBus Master Simulator
  mbpoll is a command line utility to communicate with ModBus slave (RTU or TCP).  
